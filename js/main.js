@@ -825,14 +825,17 @@ function createCoverStars() {
 
     if (!coverStars) return;
 
-    coverStars.innerHTML = "";
+    if (reducedMotion.matches) {
+        coverStars.replaceChildren();
+        return;
+    }
 
-    if (reducedMotion.matches) return;
-
-    const isMobile = window.innerWidth <= 600;
+    const isMobile = window.matchMedia("(max-width: 600px)").matches;
 
     const totalStars = isMobile ? 22 : 40;
 
+
+    const fragment = document.createDocumentFragment();
 
     for (let i = 0; i < totalStars; i++) {
 
@@ -901,9 +904,11 @@ function createCoverStars() {
 
         }s`;
 
-        coverStars.appendChild(star);
+        fragment.appendChild(star);
 
     }
+
+    coverStars.replaceChildren(fragment);
 
 }
 
@@ -11535,41 +11540,19 @@ const ceremonyConfig = {
            No vuelve a iniciar la canción.
         ================================== */
 
-        function invitationIsOpen() {
+function invitationIsOpen() {
 
-            if (!invitation) {
+    if (!invitation) {
+        return Boolean(
+            welcome && welcome.hidden
+        );
+    }
 
-                return Boolean(
-
-                    welcome &&
-
-                    welcome.hidden
-                );
-            }
-
-            const invitationVisible =
-
-                !invitation.hidden &&
-
-                getComputedStyle(invitation)
-                    .display !== "none";
-
-            const welcomeFinished =
-
-                !welcome ||
-
-                welcome.hidden ||
-
-                getComputedStyle(welcome)
-                    .display === "none";
-
-            return (
-
-                invitationVisible &&
-
-                welcomeFinished
-            );
-        }
+    return (
+        !invitation.hidden &&
+        (!welcome || welcome.hidden)
+    );
+}
 
 
         function checkInvitationOpening() {
