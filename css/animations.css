@@ -1,0 +1,8328 @@
+/* Secciones 01–03: restauración de animaciones */
+@keyframes premiumReveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+    filter: blur(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+@keyframes softReveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes premiumWhiteGlow {
+  0%,
+  100% {
+    text-shadow:
+      0 0 3px white,
+      0 0 9px white,
+      0 0 18px #dce8ff,
+      0 0 28px #9ebcff;
+  }
+  50% {
+    text-shadow:
+      0 0 5px white,
+      0 0 14px white,
+      0 0 28px #dce8ff,
+      0 0 42px #9ebcff;
+  }
+}
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+    transform: scale(0.65);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.2);
+  }
+}
+@keyframes celestialSparkle {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.7) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2) rotate(20deg);
+  }
+}
+.welcome-top {
+  animation: premiumReveal 1.5s ease both;
+}
+.eyebrow {
+  animation: premiumWhiteGlow 4s ease-in-out infinite;
+}
+.title-sparkle {
+  animation: celestialSparkle 3.5s ease-in-out infinite;
+}
+.sparkle-right {
+  animation-delay: 1.5s;
+}
+.top-ornament {
+  animation: softReveal 1.2s ease 0.4s both;
+}
+.welcome-copy .date {
+  animation: premiumReveal 1.3s ease 0.6s both;
+}
+.welcome-copy .ornament {
+  animation: softReveal 1.3s ease 0.8s both;
+}
+.button-wrapper {
+  animation: softReveal 1.2s ease 1s both;
+}
+.welcome-bottom {
+  animation: premiumReveal 1.7s ease 1.3s both;
+}
+.star {
+  animation: twinkle 4s ease-in-out infinite;
+}
+@keyframes cinematicFade {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  25%,
+  75% {
+    opacity: 1;
+  }
+}
+@keyframes cinematicLight {
+  0% {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  30% {
+    opacity: 0.75;
+  }
+  60% {
+    opacity: 0.4;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.5);
+  }
+}
+@keyframes emblemReveal {
+  0%,
+  12% {
+    opacity: 0;
+    transform: scale(0.85);
+    filter: blur(8px);
+  }
+  35%,
+  65% {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.06);
+    filter: blur(3px);
+  }
+}
+@keyframes ringExpand {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  35% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.8);
+  }
+}
+@keyframes particleBurst {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0);
+  }
+  25% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--particle-x), var(--particle-y)) rotate(90deg)
+      scale(0.3);
+  }
+}
+@keyframes coverCinematicReveal {
+  from {
+    opacity: 0;
+    transform: scale(1.035);
+    filter: blur(5px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+}
+.cinematic-transition.active {
+  animation: cinematicFade 2.2s ease both;
+}
+.cinematic-transition.active .transition-light {
+  animation: cinematicLight 2.2s ease both;
+}
+.cinematic-transition.active .transition-emblem {
+  animation: emblemReveal 2.2s ease both;
+}
+.cinematic-transition.active .ring-one {
+  animation: ringExpand 1.8s ease-out both;
+}
+.cinematic-transition.active .ring-two {
+  animation: ringExpand 1.8s ease-out 0.2s both;
+}
+.cinematic-transition.active .ring-three {
+  animation: ringExpand 1.8s ease-out 0.4s both;
+}
+.cinematic-transition.active .transition-particle {
+  animation: particleBurst 1.7s ease-out both;
+}
+#invitation.cinematic-enter {
+  animation: coverCinematicReveal 1.5s ease both;
+}
+/* Sección 02 */
+@keyframes coverTextReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+    filter: blur(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+@keyframes calendarReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes coverStarTwinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+    transform: scale(0.7);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.2);
+  }
+}
+@keyframes scrollIndicator {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateY(7px);
+    opacity: 1;
+  }
+}
+@keyframes coverAtmosphere {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+.main-cover:not(.cover-visible) .cover-heading,
+.main-cover:not(.cover-visible) .cover-information,
+.main-cover:not(.cover-visible) .cover-scroll {
+  opacity: 0;
+}
+.main-cover.cover-visible .cover-heading {
+  animation: coverTextReveal 1.5s ease both;
+}
+.main-cover.cover-visible .cover-full-name {
+  animation: coverTextReveal 1.4s ease 0.3s both;
+}
+.main-cover.cover-visible .cover-divider {
+  animation: coverTextReveal 1.3s ease 0.5s both;
+}
+.main-cover.cover-visible .cover-message {
+  animation: coverTextReveal 1.5s ease 0.7s both;
+}
+.main-cover.cover-visible .cover-center-star {
+  animation: coverTextReveal 1.3s ease 0.9s both;
+}
+.main-cover.cover-visible .cover-calendar {
+  animation: calendarReveal 1.6s ease 1s both;
+}
+.main-cover.cover-visible .cover-scroll {
+  animation: coverTextReveal 1.4s ease 1.3s both;
+}
+.cover-star {
+  animation: coverStarTwinkle 5s ease-in-out infinite;
+}
+.scroll-arrow {
+  animation: scrollIndicator 2.4s ease-in-out infinite;
+}
+.cover-overlay {
+  animation: coverAtmosphere 8s ease-in-out infinite;
+}
+/* Sección 03 */
+@keyframes dedicationCardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes dedicationTextReveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes dedicationLineReveal {
+  from {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+@keyframes dedicationTwinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+    transform: scale(0.75);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.15);
+  }
+}
+@keyframes dedicationEmblemGlow {
+  0%,
+  100% {
+    opacity: 0.8;
+    text-shadow: 0 0 8px #e9c77d44;
+  }
+  50% {
+    opacity: 1;
+    text-shadow: 0 0 17px #e9c77d99;
+  }
+}
+@keyframes dedicationLuxuryGlow {
+  0%,
+  100% {
+    text-shadow:
+      0 2px 5px #0005,
+      0 0 10px #ffffff33,
+      0 0 18px #b4cdff22;
+  }
+  50% {
+    text-shadow:
+      0 2px 5px #0005,
+      0 0 16px #ffffff55,
+      0 0 28px #b4cdff44;
+  }
+}
+.dedication-section.dedication-ready:not(.dedication-visible) .dedication-card {
+  opacity: 0;
+}
+.dedication-visible .dedication-card {
+  animation: dedicationCardReveal 1.2s ease-out both;
+}
+.dedication-visible .dedication-label {
+  animation: dedicationTextReveal 1s ease 0.2s both;
+}
+.dedication-visible .dedication-title {
+  animation:
+    dedicationTextReveal 1.3s ease 0.35s both,
+    dedicationLuxuryGlow 6s ease-in-out 2s infinite;
+}
+.dedication-visible .dedication-divider span {
+  animation: dedicationLineReveal 1.3s ease 0.5s both;
+}
+.dedication-visible .dedication-message p:nth-child(1) {
+  animation: dedicationTextReveal 1s ease 0.6s both;
+}
+.dedication-visible .dedication-message p:nth-child(2) {
+  animation: dedicationTextReveal 1s ease 0.85s both;
+}
+.dedication-visible .dedication-message p:nth-child(3) {
+  animation: dedicationTextReveal 1s ease 1.1s both;
+}
+.dedication-visible .dedication-signature {
+  animation: dedicationTextReveal 1.6s ease 1.35s both;
+}
+.dedication-visible .signature-line {
+  animation: dedicationLineReveal 1s ease 1.65s both;
+}
+.dedication-visible .dedication-star {
+  animation: dedicationTwinkle 5s ease-in-out infinite;
+}
+.dedication-visible .dedication-emblem span:nth-child(2) {
+  animation: dedicationEmblemGlow 5s ease-in-out infinite;
+}
+.dedication-section:not(.dedication-in-view) .dedication-star,
+.dedication-section:not(.dedication-in-view)
+  .dedication-emblem
+  span:nth-child(2) {
+  animation-play-state: paused;
+}
+@media (max-width: 600px) {
+  .welcome-top {
+    animation-duration: 1.2s;
+  }
+  .button-wrapper {
+    animation-duration: 1s;
+  }
+  .dedication-visible .dedication-card {
+    animation-duration: 1s;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .main-cover .cover-heading,
+  .main-cover .cover-information,
+  .main-cover .cover-scroll,
+  .dedication-section .dedication-card {
+    opacity: 1 !important;
+  }
+}
+
+/* =========================================
+   SECCIÓN 03
+   ANIMACIONES FLORALES CORREGIDAS
+========================================= */
+
+/* ENTRADA DESDE ABAJO A LA IZQUIERDA */
+
+@keyframes flowerBottomLeftReveal {
+  from {
+    opacity: 0;
+
+    translate: -12px 15px;
+  }
+
+  to {
+    opacity: 1;
+
+    translate: 0 0;
+  }
+}
+
+/* ENTRADA DESDE ARRIBA A LA DERECHA */
+
+@keyframes flowerTopRightReveal {
+  from {
+    opacity: 0;
+
+    translate: 12px -15px;
+  }
+
+  to {
+    opacity: 1;
+
+    translate: 0 0;
+  }
+}
+
+/* MOVIMIENTO NATURAL DE LOS GIRASOLES */
+
+@keyframes flowerNaturalSway {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+/* GIRASOLES INFERIORES IZQUIERDOS */
+
+.dedication-visible .dedication-botanical .flower-left {
+  animation:
+    flowerBottomLeftReveal 1.5s ease 0.8s both,
+    flowerNaturalSway 8s ease-in-out 2.3s infinite;
+}
+
+/* GIRASOLES SUPERIORES DERECHOS */
+
+.dedication-visible .dedication-botanical .flower-right {
+  animation:
+    flowerTopRightReveal 1.5s ease 0.5s both,
+    flowerNaturalSway 9s ease-in-out 2s infinite;
+}
+
+/* PAUSAR ANIMACIONES FUERA DE PANTALLA */
+
+.dedication-section:not(.dedication-in-view)
+  .dedication-botanical
+  .dedication-flower {
+  animation-play-state: paused;
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+  .dedication-botanical .dedication-flower {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* =========================================
+   SECCIÓN 04
+   ANIMACIONES CELESTIALES PREMIUM
+========================================= */
+
+/* APARICIÓN CINEMATOGRÁFICA */
+
+@keyframes familyReveal {
+  from {
+    opacity: 0;
+
+    transform: translateY(20px);
+
+    filter: blur(5px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+
+    filter: blur(0);
+  }
+}
+
+/* REVELACIÓN ESPECIAL DE LOS NOMBRES */
+
+@keyframes familyNameReveal {
+  from {
+    opacity: 0;
+
+    transform: translateY(12px) scale(0.97);
+
+    filter: blur(5px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0) scale(1);
+
+    filter: blur(0);
+  }
+}
+
+/* APARICIÓN DE LOS TÍTULOS */
+
+@keyframes familyRoleReveal {
+  from {
+    opacity: 0;
+
+    clip-path: inset(0 0 100% 0);
+
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+
+    clip-path: inset(-20% -20% -20% -20%);
+
+    transform: translateY(0);
+  }
+}
+
+/* ILUMINACIÓN DE LOS TÍTULOS */
+
+@keyframes familyTitleGlow {
+  0%,
+  100% {
+    text-shadow:
+      0 2px 6px #0008,
+      0 0 10px #ffffff33;
+  }
+
+  50% {
+    text-shadow:
+      0 2px 6px #0008,
+      0 0 17px #ffffff77,
+      0 0 28px #b7cdff44;
+  }
+}
+
+/* ILUMINACIÓN DORADA */
+
+@keyframes familyGoldGlow {
+  0%,
+  100% {
+    text-shadow:
+      0 2px 6px #0006,
+      0 0 8px #e9c77d33;
+  }
+
+  50% {
+    text-shadow:
+      0 2px 6px #0006,
+      0 0 18px #e9c77d77;
+  }
+}
+
+/* ESTRELLAS */
+
+@keyframes familyTwinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+
+    transform: scale(0.7);
+  }
+
+  50% {
+    opacity: 0.95;
+
+    transform: scale(1.2);
+  }
+}
+
+/* MOVIMIENTO CINEMATOGRÁFICO DEL FONDO */
+
+@keyframes familyPaintingMotion {
+  0%,
+  100% {
+    transform: scale(1.02) translate(-0.6%, 0);
+  }
+
+  50% {
+    transform: scale(1.09) translate(0.6%, -0.5%);
+  }
+}
+
+/* ROTACIÓN CELESTIAL */
+
+@keyframes familyOrbit {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* DIBUJAR CONSTELACIONES */
+
+@keyframes familyConstellationDraw {
+  from {
+    stroke-dashoffset: 500;
+
+    opacity: 0;
+  }
+
+  to {
+    stroke-dashoffset: 0;
+
+    opacity: 1;
+  }
+}
+
+/* APARICIÓN DE LOS PUNTOS DE LA CONSTELACIÓN */
+
+@keyframes familyConstellationPoints {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* LÍNEAS DORADAS */
+
+@keyframes familyLineReveal {
+  from {
+    transform: scaleX(0);
+
+    opacity: 0;
+  }
+
+  to {
+    transform: scaleX(1);
+
+    opacity: 1;
+  }
+}
+
+/* ESTRELLAS FUGACES */
+
+@keyframes familyMeteorTravel {
+  0%,
+  65% {
+    opacity: 0;
+
+    transform: translate(-100px, -70px) rotate(35deg);
+  }
+
+  70% {
+    opacity: 0.85;
+  }
+
+  88%,
+  100% {
+    opacity: 0;
+
+    transform: translate(65vw, 45vw) rotate(35deg);
+  }
+}
+
+/* =========================================
+   PREPARACIÓN DE ANIMACIONES
+========================================= */
+
+.family-ready:not(.family-visible) .family-header,
+.family-ready:not(.family-visible) .family-constellation {
+  opacity: 0;
+}
+
+.family-ready .family-group:not(.family-group-visible) {
+  opacity: 0;
+}
+
+.family-ready .family-footer:not(.family-footer-visible) {
+  opacity: 0;
+}
+
+/* =========================================
+   ANIMACIONES DEL ENCABEZADO
+========================================= */
+
+.family-visible .family-label {
+  animation: familyReveal 1.3s ease both;
+}
+
+.family-visible .family-celestial {
+  animation: familyReveal 1.5s ease 0.2s both;
+}
+
+.family-visible .family-title {
+  animation:
+    familyRoleReveal 1.8s ease 0.4s both,
+    familyTitleGlow 6s ease-in-out 2.2s infinite;
+}
+
+.family-visible .family-introduction {
+  animation: familyReveal 1.5s ease 0.8s both;
+}
+
+/* =========================================
+   ÓRBITA CELESTIAL
+========================================= */
+
+.middle-ring {
+  animation: familyOrbit 40s linear infinite;
+}
+
+.celestial-orbit {
+  animation: familyOrbit 10s linear infinite;
+}
+
+.celestial-core {
+  animation: familyGoldGlow 5s ease-in-out infinite;
+}
+
+/* =========================================
+   CONSTELACIONES
+========================================= */
+
+.family-visible .constellation-path {
+  stroke-dasharray: 500;
+
+  animation: familyConstellationDraw 2.8s ease 0.5s both;
+}
+
+.family-visible .constellation-points {
+  animation: familyConstellationPoints 1.5s ease 0.9s both;
+}
+
+.family-visible .constellation-center {
+  animation: familyTwinkle 4s ease-in-out infinite;
+}
+
+/* =========================================
+   ANIMACIONES INDIVIDUALES DE CADA GRUPO
+========================================= */
+
+.family-group-visible .family-chapter {
+  animation: familyReveal 1.2s ease both;
+}
+
+.family-group-visible .family-role {
+  animation:
+    familyRoleReveal 1.5s ease 0.15s both,
+    familyGoldGlow 7s ease-in-out 2s infinite;
+}
+
+/* PRIMER NOMBRE */
+
+.family-group-visible .family-name:first-child {
+  animation: familyNameReveal 1.6s ease 0.4s both;
+}
+
+/* SEPARADOR ENTRE LOS NOMBRES */
+
+.family-group-visible .family-couple-decoration {
+  animation: familyReveal 1.2s ease 0.65s both;
+}
+
+.family-group-visible .family-couple-decoration span {
+  animation: familyLineReveal 1.5s ease 0.65s both;
+}
+
+/* SEGUNDO NOMBRE */
+
+.family-group-visible .family-name:last-child {
+  animation: familyNameReveal 1.6s ease 0.9s both;
+}
+
+/* FRASE DE CADA GRUPO */
+
+.family-group-visible .family-group-message {
+  animation: familyReveal 1.4s ease 1.2s both;
+}
+
+/* =========================================
+   SEPARADORES PRINCIPALES
+========================================= */
+
+.family-visible .family-divider span {
+  animation: familyLineReveal 1.7s ease 0.7s both;
+}
+
+.family-visible .divider-main-star {
+  animation: familyGoldGlow 5s ease-in-out infinite;
+}
+
+/* =========================================
+   AGRADECIMIENTO
+========================================= */
+
+.family-footer-visible .family-footer-emblem {
+  animation: familyReveal 1.3s ease both;
+}
+
+.family-footer-visible .family-thanks {
+  animation: familyReveal 1.6s ease 0.3s both;
+}
+
+.family-footer-visible .family-gratitude {
+  animation:
+    familyRoleReveal 2s ease 0.7s both,
+    familyGoldGlow 6s ease-in-out 3s infinite;
+}
+
+/* =========================================
+   ANIMACIONES AMBIENTALES
+========================================= */
+
+.family-background {
+  animation: familyPaintingMotion 22s ease-in-out infinite;
+}
+
+.family-star {
+  animation: familyTwinkle 5s ease-in-out infinite;
+}
+
+.meteor-one {
+  animation: familyMeteorTravel 14s linear infinite;
+}
+
+.meteor-two {
+  animation: familyMeteorTravel 19s linear 5s infinite;
+}
+
+.meteor-three {
+  animation: familyMeteorTravel 23s linear 9s infinite;
+}
+
+/* =========================================
+   PAUSAR EFECTOS FUERA DE PANTALLA
+========================================= */
+
+.family-section:not(.family-in-view) .family-background,
+.family-section:not(.family-in-view) .family-star,
+.family-section:not(.family-in-view) .family-meteor,
+.family-section:not(.family-in-view) .middle-ring,
+.family-section:not(.family-in-view) .celestial-orbit,
+.family-section:not(.family-in-view) .celestial-core,
+.family-section:not(.family-in-view) .constellation-center,
+.family-section:not(.family-in-view) .family-title,
+.family-section:not(.family-in-view) .family-role,
+.family-section:not(.family-in-view) .family-gratitude,
+.family-section:not(.family-in-view) .divider-main-star {
+  animation-play-state: paused;
+}
+
+/* =========================================
+   OPTIMIZACIÓN MÓVIL
+========================================= */
+
+@media (max-width: 600px) {
+  .family-background {
+    animation-duration: 28s;
+  }
+
+  .family-star {
+    text-shadow:
+      0 0 4px #ffffff,
+      0 0 7px #e9c77d66;
+  }
+
+  .family-group-visible .family-name:first-child {
+    animation-duration: 1.3s;
+  }
+
+  .family-group-visible .family-name:last-child {
+    animation-duration: 1.3s;
+  }
+
+  .meteor-three {
+    display: none;
+  }
+}
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .family-section,
+  .family-section *,
+  .family-section *::before,
+  .family-section *::after {
+    animation: none !important;
+
+    transition: none !important;
+
+    opacity: 1 !important;
+
+    filter: none !important;
+
+    clip-path: none !important;
+
+    stroke-dashoffset: 0 !important;
+  }
+
+  .family-meteors {
+    display: none;
+  }
+}
+
+/* =========================================
+   SECCIÓN 05 - CUENTA REGRESIVA
+   ANIMACIONES PREMIUM ARTÍSTICAS
+   LA ÚLTIMA PINCELADA
+========================================= */
+
+/* =========================================
+   SWEET SIXTEEN ALEXANDRA
+
+   SECCIÓN 05 - CUENTA REGRESIVA
+   LA DANZA DEL TIEMPO ENCANTADO
+
+   ANIMACIONES PREMIUM
+========================================= */
+
+/* =========================================
+   01. APARICIÓN CINEMATOGRÁFICA
+========================================= */
+
+@keyframes countdownReveal {
+  from {
+    opacity: 0;
+
+    transform: translateY(22px);
+
+    filter: blur(5px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+
+    filter: blur(0);
+  }
+}
+
+/* =========================================
+   02. REVELACIÓN DEL TÍTULO
+========================================= */
+
+@keyframes countdownTitleReveal {
+  from {
+    opacity: 0;
+
+    transform: translateY(15px) scale(0.97);
+
+    clip-path: inset(0 0 100% 0);
+
+    filter: blur(5px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0) scale(1);
+
+    clip-path: inset(-20%);
+
+    filter: blur(0);
+  }
+}
+
+/* =========================================
+   03. ILUMINACIÓN BLANCA DEL TÍTULO
+========================================= */
+
+@keyframes countdownTitleGlow {
+  0%,
+  100% {
+    text-shadow:
+      0 2px 8px #0008,
+      0 0 10px #ffffff44,
+      0 0 20px #c7dcff33;
+  }
+
+  50% {
+    text-shadow:
+      0 2px 8px #0008,
+      0 0 15px #ffffff77,
+      0 0 30px #c7dcff44;
+  }
+}
+
+/* =========================================
+   04. APARICIÓN DE LAS LÍNEAS DORADAS
+========================================= */
+
+@keyframes countdownLineReveal {
+  from {
+    opacity: 0;
+
+    transform: scaleX(0);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: scaleX(1);
+  }
+}
+
+/* =========================================
+   05. MOVIMIENTO DEL FONDO MARINO
+========================================= */
+
+@keyframes countdownBackgroundFloat {
+  0%,
+  100% {
+    transform: scale(1.02) translate(0, 0);
+  }
+
+  50% {
+    transform: scale(1.08) translate(0.4%, -0.4%);
+  }
+}
+
+/* =========================================
+   06. ESTRELLAS AMBIENTALES
+========================================= */
+
+@keyframes countdownStarsTwinkle {
+  0%,
+  100% {
+    opacity: 0.12;
+
+    transform: scale(0.65);
+  }
+
+  50% {
+    opacity: 0.9;
+
+    transform: scale(1.18);
+  }
+}
+
+/* =========================================
+   07. APARICIÓN DE LA PINTURA
+========================================= */
+
+@keyframes countdownPaintingReveal {
+  from {
+    opacity: 0;
+
+    transform: translateY(18px) scale(0.95);
+
+    filter: blur(6px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0) scale(1);
+
+    filter: blur(0);
+  }
+}
+
+/* =========================================
+   08. MOVIMIENTO DEL MARCO BARROCO
+========================================= */
+
+@keyframes countdownFrameFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* =========================================
+   09. REFLEJOS DORADOS DEL MARCO
+========================================= */
+
+@keyframes countdownFrameGoldLight {
+  0%,
+  100% {
+    filter: drop-shadow(0 12px 15px #0007) drop-shadow(0 0 5px #e7c97b22)
+      brightness(1);
+  }
+
+  50% {
+    filter: drop-shadow(0 12px 15px #0007) drop-shadow(0 0 11px #e7c97b44)
+      brightness(1.08);
+  }
+}
+
+/* =========================================
+   10. ILUMINACIÓN DETRÁS DE LA PINTURA
+========================================= */
+
+@keyframes countdownPaintingHalo {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+/* =========================================
+   11. DESTELLOS DE ESTRELLAS DORADAS
+========================================= */
+
+@keyframes countdownStarGlow {
+  0%,
+  100% {
+    opacity: 0.65;
+
+    text-shadow:
+      0 0 4px #ffffff44,
+      0 0 8px #e7c97b66;
+  }
+
+  50% {
+    opacity: 1;
+
+    text-shadow:
+      0 0 8px #ffffff99,
+      0 0 16px #e7c97b99;
+  }
+}
+
+/* =========================================
+   LA DANZA DEL TIEMPO ENCANTADO
+
+   NUEVAS ANIMACIONES
+========================================= */
+
+/* =========================================
+   12. TRAZADO DE LAS PINCELADAS
+
+   Las líneas doradas se dibujan
+   progresivamente sobre el cielo.
+========================================= */
+
+@keyframes enchantedBrushDraw {
+  from {
+    stroke-dashoffset: var(--enchanted-path-length, 1200);
+  }
+
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* =========================================
+   13. RESPIRACIÓN DE LAS PINCELADAS
+========================================= */
+
+@keyframes enchantedBrushBreathing {
+  0%,
+  100% {
+    opacity: 0.15;
+  }
+
+  50% {
+    opacity: 0.35;
+  }
+}
+
+/* =========================================
+   14. APARICIÓN DE CADA UNIDAD
+
+   Cuando el hada alcanza un número,
+   este aparece desde una luz difuminada.
+========================================= */
+
+@keyframes enchantedUnitReveal {
+  0% {
+    opacity: 0;
+
+    translate: 0 7px;
+
+    filter: blur(7px);
+  }
+
+  60% {
+    opacity: 0.9;
+
+    translate: 0 -1px;
+
+    filter: blur(1px);
+  }
+
+  100% {
+    opacity: 1;
+
+    translate: 0 0;
+
+    filter: blur(0);
+  }
+}
+
+/* =========================================
+   15. ENCENDIDO INICIAL DEL HALO BLANCO
+========================================= */
+
+@keyframes enchantedHaloIgnition {
+  0% {
+    opacity: 0;
+
+    scale: 0.35;
+  }
+
+  40% {
+    opacity: 1;
+
+    scale: 1.12;
+  }
+
+  100% {
+    opacity: var(--enchanted-halo-opacity);
+
+    scale: 1;
+  }
+}
+
+/* =========================================
+   16. RESPIRACIÓN LUMINOSA PERMANENTE
+
+   La luz aumenta y disminuye suavemente
+   después del encendido inicial.
+========================================= */
+
+@keyframes enchantedHaloBreathing {
+  0%,
+  100% {
+    opacity: calc(var(--enchanted-halo-opacity) * 0.78);
+
+    scale: 0.96;
+  }
+
+  50% {
+    opacity: var(--enchanted-halo-opacity);
+
+    scale: 1.06;
+  }
+}
+
+/* =========================================
+   17. DESTELLO MÁGICO DE ENCENDIDO
+
+   Simula una pequeña explosión de luz
+   cuando el hada despierta un número.
+========================================= */
+
+@keyframes enchantedIgnitionFlash {
+  0% {
+    opacity: 0;
+
+    scale: 0.15;
+  }
+
+  25% {
+    opacity: 0.85;
+
+    scale: 0.75;
+  }
+
+  45% {
+    opacity: 0.65;
+
+    scale: 1.25;
+  }
+
+  100% {
+    opacity: 0;
+
+    scale: 1.9;
+  }
+}
+
+/* =========================================
+   18. APARICIÓN DE LOS NÚMEROS
+========================================= */
+
+@keyframes enchantedNumberReveal {
+  from {
+    opacity: 0;
+
+    translate: 0 8px;
+
+    filter: blur(4px);
+  }
+
+  to {
+    opacity: 1;
+
+    translate: 0 0;
+
+    filter: blur(0);
+  }
+}
+
+/* =========================================
+   19. CAMBIO DE LOS NÚMEROS
+
+   Una transición delicada, sin el efecto
+   mecánico del diseño anterior.
+========================================= */
+
+@keyframes enchantedDigitChange {
+  from {
+    opacity: 0.55;
+
+    translate: 0 3px;
+  }
+
+  to {
+    opacity: 1;
+
+    translate: 0 0;
+  }
+}
+
+/* =========================================
+   20. ILUMINACIÓN DEL NÚMERO DE DÍAS
+========================================= */
+
+@keyframes enchantedDaysGlow {
+  0%,
+  100% {
+    text-shadow:
+      0 3px 6px #0005,
+      0 0 8px #fff0bd33,
+      0 0 20px #ffffff22;
+  }
+
+  50% {
+    text-shadow:
+      0 3px 6px #0005,
+      0 0 12px #fff0bd55,
+      0 0 26px #ffffff44;
+  }
+}
+
+/* =========================================
+   21. APARICIÓN DE LAS ETIQUETAS
+========================================= */
+
+@keyframes enchantedLabelReveal {
+  from {
+    opacity: 0;
+
+    translate: 0 4px;
+  }
+
+  to {
+    opacity: 1;
+
+    translate: 0 0;
+  }
+}
+
+/* =========================================
+   22. DESTELLOS DE ESTRELLAS DECORATIVAS
+========================================= */
+
+@keyframes enchantedDecorationTwinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+
+    scale: 0.85;
+  }
+
+  50% {
+    opacity: 1;
+
+    scale: 1.12;
+  }
+}
+
+/* =========================================
+   ANIMACIONES DEL HADA DE LUZ
+========================================= */
+
+/* =========================================
+   23. APARICIÓN DEL HADA
+========================================= */
+
+@keyframes enchantedFairyEntrance {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* =========================================
+   24. DESPEDIDA DEL HADA
+========================================= */
+
+@keyframes enchantedFairyExit {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+/* =========================================
+   25. RESPIRACIÓN DEL HALO EXTERIOR
+========================================= */
+
+@keyframes enchantedFairyHalo {
+  0%,
+  100% {
+    opacity: 0.65;
+
+    scale: 0.9;
+  }
+
+  50% {
+    opacity: 1;
+
+    scale: 1.15;
+  }
+}
+
+/* =========================================
+   26. MOVIMIENTO DEL HALO INTERIOR
+========================================= */
+
+@keyframes enchantedFairyInnerGlow {
+  0%,
+  100% {
+    opacity: 0.3;
+
+    scale: 0.9;
+  }
+
+  50% {
+    opacity: 0.65;
+
+    scale: 1.12;
+  }
+}
+
+/* =========================================
+   27. MOVIMIENTO DE LA ESTRELLA CENTRAL
+
+   Solo rota la estrella interior.
+   JavaScript controla la trayectoria
+   del grupo completo del hada.
+========================================= */
+
+@keyframes enchantedFairyStarMotion {
+  0% {
+    rotate: 0deg;
+
+    scale: 0.85;
+  }
+
+  50% {
+    rotate: 180deg;
+
+    scale: 1.15;
+  }
+
+  100% {
+    rotate: 360deg;
+
+    scale: 0.85;
+  }
+}
+
+/* =========================================
+   28. NÚCLEO LUMINOSO DEL HADA
+========================================= */
+
+@keyframes enchantedFairyCorePulse {
+  0%,
+  100% {
+    opacity: 0.75;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+/* =========================================
+   29. POLVO MÁGICO
+
+   Las partículas se dispersan lentamente
+   mientras pierden su luminosidad.
+========================================= */
+
+@keyframes enchantedDustFade {
+  0% {
+    opacity: 0.95;
+
+    scale: 1;
+
+    translate: 0 0;
+  }
+
+  30% {
+    opacity: 0.75;
+  }
+
+  100% {
+    opacity: 0;
+
+    scale: 0.15;
+
+    translate: var(--dust-x, 0px) var(--dust-y, 8px);
+  }
+}
+
+/* =========================================
+   30. ENCENDIDO DE LA ESTRELLA FINAL
+========================================= */
+
+@keyframes enchantedFinalStarIgnition {
+  0% {
+    opacity: 0;
+
+    scale: 0.3;
+  }
+
+  45% {
+    opacity: 1;
+
+    scale: 1.35;
+  }
+
+  75% {
+    opacity: 0.85;
+
+    scale: 0.95;
+  }
+
+  100% {
+    opacity: 1;
+
+    scale: 1;
+  }
+}
+
+/* =========================================
+   31. ILUMINACIÓN DE LA ESTRELLA FINAL
+========================================= */
+
+@keyframes enchantedFinalStarBreathing {
+  0%,
+  100% {
+    opacity: 0.65;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+/* =========================================
+   32. APARICIÓN DEL MENSAJE ARTÍSTICO
+========================================= */
+
+@keyframes enchantedMessageReveal {
+  from {
+    opacity: 0;
+
+    transform: translateY(12px);
+
+    filter: blur(4px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+
+    filter: blur(0);
+  }
+}
+
+/* =========================================
+   PREPARACIÓN DE LAS ANIMACIONES
+========================================= */
+
+/* OCULTAR ELEMENTOS ANTES DE SU ENTRADA */
+
+.countdown-section.countdown-ready .count-reveal:not(.count-visible) {
+  opacity: 0;
+}
+
+/* ANIMACIÓN GENERAL */
+
+.countdown-section .count-visible {
+  animation: countdownReveal 1.3s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+/* =========================================
+   ENCABEZADO DE LA SECCIÓN 05
+========================================= */
+
+.countdown-header.count-visible {
+  animation: none;
+
+  opacity: 1;
+}
+
+.countdown-header.count-visible .countdown-label {
+  animation: countdownReveal 1.1s ease both;
+}
+
+.countdown-header.count-visible .countdown-title {
+  animation:
+    countdownTitleReveal 1.7s ease 0.15s both,
+    countdownTitleGlow 6s ease-in-out 2s infinite;
+}
+
+.countdown-header.count-visible .countdown-subtitle {
+  animation: countdownReveal 1.3s ease 0.55s both;
+}
+
+.countdown-header.count-visible .countdown-divider span {
+  animation: countdownLineReveal 1.5s ease 0.75s both;
+}
+
+.countdown-header.count-visible .countdown-divider i {
+  animation: countdownStarGlow 5s ease-in-out infinite;
+}
+
+/* =========================================
+   MOVIMIENTO AMBIENTAL
+========================================= */
+
+.countdown-section .countdown-atmosphere {
+  animation: countdownBackgroundFloat 28s ease-in-out infinite;
+}
+
+.countdown-section .countdown-star {
+  animation: countdownStarsTwinkle 5s ease-in-out infinite;
+}
+
+/* =========================================
+   ANIMACIONES DE LA PINTURA
+========================================= */
+
+.countdown-gallery.count-visible {
+  animation: countdownPaintingReveal 1.8s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.countdown-section .countdown-frame-shell {
+  animation: countdownFrameFloat 7s ease-in-out infinite;
+}
+
+.countdown-section .countdown-frame-overlay {
+  animation: countdownFrameGoldLight 8s ease-in-out infinite;
+}
+
+.countdown-section .countdown-frame-shell::before {
+  animation: countdownPaintingHalo 7s ease-in-out infinite;
+}
+
+.countdown-gallery.count-visible .countdown-caption span {
+  animation: countdownReveal 1.4s ease 0.45s both;
+}
+
+.countdown-gallery.count-visible .countdown-caption small {
+  animation: countdownReveal 1.3s ease 0.75s both;
+}
+
+/* =========================================
+   ACTIVACIÓN DE LA CUENTA ENCANTADA
+
+   enchanted-ready:
+       El hada está preparada.
+
+   enchanted-started:
+       Comienza el recorrido mágico.
+
+   is-lit:
+       El hada encendió una unidad.
+
+   enchanted-complete:
+       Finalizó el recorrido.
+========================================= */
+
+/* EVITAR UNA ANIMACIÓN GENERAL QUE
+   INTERFIERA CON EL RECORRIDO DEL HADA */
+
+.enchanted-countdown.count-visible {
+  animation: none;
+
+  opacity: 1;
+}
+
+/* =========================================
+   UNIDADES APAGADAS INICIALMENTE
+
+   Solo se ocultan cuando JavaScript
+   confirma que la animación está lista.
+========================================= */
+
+.enchanted-countdown.enchanted-ready .enchanted-unit:not(.is-lit) {
+  opacity: 0;
+}
+
+/* HALOS APAGADOS */
+
+.enchanted-countdown.enchanted-ready
+  .enchanted-unit:not(.is-lit)
+  .enchanted-halo {
+  opacity: 0;
+}
+
+/* DESTELLOS APAGADOS */
+
+.enchanted-countdown .enchanted-unit:not(.is-lit) .enchanted-ignition {
+  opacity: 0;
+}
+
+/* =========================================
+   PINCELADAS ANTES DE COMENZAR
+========================================= */
+
+.enchanted-ready:not(.enchanted-started) .enchanted-brush {
+  opacity: 0;
+}
+
+/* =========================================
+   TRAZADO DE LA PINCELADA PRINCIPAL
+========================================= */
+
+.enchanted-started .enchanted-brush.brush-primary {
+  stroke-dasharray: var(--enchanted-path-length, 1200);
+
+  animation: enchantedBrushDraw 5.5s ease-out both;
+}
+
+/* PINCELADA SECUNDARIA */
+
+.enchanted-started .enchanted-brush.brush-secondary {
+  stroke-dasharray: var(--enchanted-path-length, 1200);
+
+  animation: enchantedBrushDraw 5.8s ease-out 0.15s both;
+}
+
+/* PINCELADA AMBIENTAL */
+
+.enchanted-started .enchanted-brush.brush-ambient {
+  stroke-dasharray: var(--enchanted-path-length, 1200);
+
+  animation:
+    enchantedBrushDraw 5.8s ease-out 0.3s both,
+    enchantedBrushBreathing 8s ease-in-out 6.1s infinite;
+}
+
+/* =========================================
+   ENCENDER CADA UNIDAD DEL TIEMPO
+========================================= */
+
+.enchanted-unit.is-lit {
+  opacity: 1;
+
+  animation: enchantedUnitReveal 1.1s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+/* =========================================
+   ENCENDIDO DEL HALO BLANCO
+
+   Después del primer destello,
+   comienza la respiración permanente.
+========================================= */
+
+.enchanted-unit.is-lit .enchanted-halo {
+  animation:
+    enchantedHaloIgnition 1.5s ease-out both,
+    enchantedHaloBreathing var(--halo-duration, 7s) ease-in-out 1.5s infinite;
+}
+
+/* DISTINTA VELOCIDAD PARA CADA LUZ */
+
+.enchanted-days {
+  --halo-duration: 8s;
+}
+
+.enchanted-hours {
+  --halo-duration: 6.5s;
+}
+
+.enchanted-minutes {
+  --halo-duration: 7.5s;
+}
+
+.enchanted-seconds {
+  --halo-duration: 6s;
+}
+
+/* =========================================
+   DESTELLO AL ENCENDER CADA NÚMERO
+========================================= */
+
+.enchanted-unit.is-lit .enchanted-ignition {
+  animation: enchantedIgnitionFlash 1.5s ease-out both;
+}
+
+/* =========================================
+   REVELAR LOS NÚMEROS
+========================================= */
+
+.enchanted-unit.is-lit .enchanted-number {
+  animation: enchantedNumberReveal 1.1s ease 0.15s both;
+}
+
+/* ILUMINACIÓN ESPECIAL DE LOS DÍAS */
+
+.enchanted-days.is-lit .enchanted-days-number {
+  animation:
+    enchantedNumberReveal 1.2s ease 0.15s both,
+    enchantedDaysGlow 7s ease-in-out 1.35s infinite;
+}
+
+/* =========================================
+   APARICIÓN DE LAS ETIQUETAS
+========================================= */
+
+.enchanted-unit.is-lit .enchanted-unit-label {
+  animation: enchantedLabelReveal 1s ease 0.4s both;
+}
+
+.enchanted-unit.is-lit .enchanted-intro-label {
+  animation: enchantedLabelReveal 1s ease 0.2s both;
+}
+
+/* =========================================
+   ACTUALIZACIÓN DE LOS NÚMEROS
+
+   JavaScript agrega number-changed
+   únicamente cuando cambia un valor.
+========================================= */
+
+.enchanted-unit.is-lit .enchanted-number.number-changed {
+  animation: enchantedDigitChange 0.42s ease-out both;
+}
+
+/* CONSERVAR LA ILUMINACIÓN DE LOS DÍAS */
+
+.enchanted-days.is-lit .enchanted-days-number.number-changed {
+  animation:
+    enchantedDigitChange 0.42s ease-out both,
+    enchantedDaysGlow 7s ease-in-out infinite;
+}
+
+/* =========================================
+   ESTRELLAS DECORATIVAS
+========================================= */
+
+.enchanted-decoration-star {
+  animation: enchantedDecorationTwinkle 5s ease-in-out infinite;
+}
+
+.magic-star-one {
+  animation-delay: -0.5s;
+}
+
+.magic-star-two {
+  animation-delay: -1.8s;
+}
+
+.magic-star-three {
+  animation-delay: -3.1s;
+}
+
+.magic-star-four {
+  animation-delay: -4.4s;
+}
+
+/* ESTRELLAS APAGADAS ANTES DEL RECORRIDO */
+
+.enchanted-ready:not(.enchanted-started) .enchanted-decoration-stars {
+  opacity: 0;
+}
+
+/* APARICIÓN DE LAS ESTRELLAS */
+
+.enchanted-started .enchanted-decoration-stars {
+  animation: enchantedLabelReveal 2s ease both;
+}
+
+/* =========================================
+   ACTIVACIÓN DEL HADA
+========================================= */
+
+.enchanted-fairy.is-flying {
+  animation: enchantedFairyEntrance 0.65s ease-out both;
+}
+
+/* =========================================
+   DESPEDIDA DEL HADA
+========================================= */
+
+.enchanted-fairy.is-leaving {
+  animation: enchantedFairyExit 0.85s ease-in both;
+}
+
+/* =========================================
+   ILUMINACIÓN DEL HADA DURANTE EL VUELO
+========================================= */
+
+.enchanted-fairy.is-flying .fairy-outer-halo {
+  animation: enchantedFairyHalo 2.1s ease-in-out infinite;
+}
+
+.enchanted-fairy.is-flying .fairy-inner-halo {
+  animation: enchantedFairyInnerGlow 1.7s ease-in-out infinite;
+}
+
+.enchanted-fairy.is-flying .fairy-light-star {
+  animation: enchantedFairyStarMotion 4s linear infinite;
+}
+
+.enchanted-fairy.is-flying .fairy-light-core {
+  animation: enchantedFairyCorePulse 1.8s ease-in-out infinite;
+}
+
+/* =========================================
+   ACTIVACIÓN DEL POLVO MÁGICO
+
+   Cada partícula tendrá una duración
+   ligeramente distinta.
+========================================= */
+
+.enchanted-dust-particle {
+  animation: enchantedDustFade var(--dust-duration, 1.2s) ease-out both;
+}
+
+/* =========================================
+   ESTRELLA FINAL APAGADA
+========================================= */
+
+.enchanted-ready .enchanted-final-star:not(.is-lit) {
+  opacity: 0;
+}
+
+/* =========================================
+   ENCENDER LA ESTRELLA FINAL
+========================================= */
+
+.enchanted-final-star.is-lit {
+  opacity: 1;
+}
+
+.enchanted-final-star.is-lit text {
+  animation:
+    enchantedFinalStarIgnition 1.6s ease-out both,
+    enchantedFinalStarBreathing 6s ease-in-out 1.6s infinite;
+}
+
+.enchanted-final-star.is-lit .enchanted-final-halo {
+  animation:
+    enchantedHaloIgnition 1.6s ease-out both,
+    enchantedHaloBreathing 7s ease-in-out 1.6s infinite;
+}
+
+/* =========================================
+   MENSAJE DESPUÉS DEL RECORRIDO
+========================================= */
+
+.enchanted-ready:not(.enchanted-complete) .enchanted-status {
+  opacity: 0;
+}
+
+.enchanted-complete .enchanted-status {
+  animation: enchantedMessageReveal 1.8s ease both;
+}
+
+/* =========================================
+   FECHA DEL EVENTO
+========================================= */
+
+.countdown-footer.count-visible {
+  animation: none;
+
+  opacity: 1;
+}
+
+.countdown-footer.count-visible .countdown-footer-star {
+  animation:
+    countdownReveal 1.1s ease both,
+    countdownStarGlow 5s ease-in-out 1.1s infinite;
+}
+
+.countdown-footer.count-visible h3 {
+  animation: countdownTitleReveal 1.6s ease 0.15s both;
+}
+
+.countdown-footer.count-visible time {
+  animation: countdownReveal 1.4s ease 0.4s both;
+}
+
+.countdown-footer.count-visible .countdown-weekday {
+  animation: countdownReveal 1.3s ease 0.6s both;
+}
+
+.countdown-footer.count-visible .countdown-calendar-button {
+  animation: countdownReveal 1.4s ease 0.8s both;
+}
+
+/* =========================================
+   OPTIMIZACIÓN DEL RENDIMIENTO
+
+   Pausar efectos ambientales cuando la
+   sección esté fuera de pantalla.
+========================================= */
+
+.countdown-section:not(.countdown-in-view) .countdown-atmosphere,
+.countdown-section:not(.countdown-in-view) .countdown-star,
+.countdown-section:not(.countdown-in-view) .countdown-frame-shell,
+.countdown-section:not(.countdown-in-view) .countdown-frame-overlay,
+.countdown-section:not(.countdown-in-view) .countdown-frame-shell::before,
+.countdown-section:not(.countdown-in-view) .enchanted-decoration-star,
+.countdown-section:not(.countdown-in-view)
+  .enchanted-unit.is-lit
+  .enchanted-halo,
+.countdown-section:not(.countdown-in-view) .enchanted-final-star.is-lit text,
+.countdown-section:not(.countdown-in-view)
+  .enchanted-final-star.is-lit
+  .enchanted-final-halo {
+  animation-play-state: paused;
+}
+
+/* PAUSAR EFECTOS CONTINUOS UNA VEZ
+   FINALIZADO EL RECORRIDO MÁGICO */
+
+.countdown-section:not(.countdown-in-view)
+  .enchanted-complete
+  .enchanted-days-number,
+.countdown-section:not(.countdown-in-view)
+  .enchanted-complete
+  .enchanted-brush.brush-ambient {
+  animation-play-state: paused;
+}
+
+/* =========================================
+   OPTIMIZACIÓN PARA DISPOSITIVOS MÓVILES
+========================================= */
+
+@media (max-width: 600px) {
+  .countdown-section .countdown-atmosphere {
+    animation-duration: 34s;
+  }
+
+  .countdown-section .countdown-frame-shell {
+    animation-duration: 9s;
+  }
+
+  .countdown-section .countdown-frame-overlay {
+    animation-duration: 12s;
+  }
+
+  .enchanted-unit.is-lit .enchanted-halo {
+    animation-duration: 1.5s, 8s;
+  }
+
+  .enchanted-unit.is-lit .enchanted-number.number-changed {
+    animation-duration: 0.35s;
+  }
+
+  .enchanted-decoration-star {
+    animation-duration: 7s;
+  }
+
+  .enchanted-dust-particle {
+    filter: none;
+  }
+
+  .enchanted-fairy .fairy-light-core {
+    filter: drop-shadow(0 0 4px #ffffff);
+  }
+
+  .enchanted-fairy .fairy-light-star {
+    filter: drop-shadow(0 0 4px #ffffff);
+  }
+}
+
+/* =========================================
+   OPTIMIZACIÓN PARA CELULARES PEQUEÑOS
+========================================= */
+
+@media (max-width: 360px) {
+  .countdown-section .countdown-frame-overlay {
+    animation: none;
+  }
+
+  .countdown-section .countdown-frame-shell {
+    animation-duration: 11s;
+  }
+
+  .enchanted-started .enchanted-brush.brush-ambient {
+    animation: enchantedBrushDraw 5.8s ease-out 0.3s both;
+  }
+
+  .enchanted-fairy.is-flying .fairy-inner-halo {
+    animation: none;
+  }
+}
+
+/* =========================================
+   ACCESIBILIDAD
+
+   Si el usuario prefiere movimiento
+   reducido, mostramos todos los números
+   y luces sin realizar el vuelo del hada.
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .countdown-section,
+  .countdown-section *,
+  .countdown-section *::before,
+  .countdown-section *::after {
+    animation: none !important;
+
+    transition: none !important;
+
+    scroll-behavior: auto !important;
+  }
+
+  .countdown-section .count-reveal,
+  .enchanted-countdown .enchanted-unit,
+  .enchanted-countdown .enchanted-status,
+  .enchanted-countdown .enchanted-final-star,
+  .enchanted-countdown .enchanted-decoration-stars {
+    opacity: 1 !important;
+
+    filter: none !important;
+  }
+
+  .enchanted-countdown .enchanted-halo {
+    opacity: var(--enchanted-halo-opacity) !important;
+  }
+
+  .enchanted-countdown .enchanted-ignition {
+    opacity: 0 !important;
+  }
+
+  .enchanted-countdown .enchanted-brush {
+    stroke-dasharray: none !important;
+
+    stroke-dashoffset: 0 !important;
+  }
+
+  .enchanted-brush.brush-primary {
+    opacity: 0.72 !important;
+  }
+
+  .enchanted-brush.brush-secondary {
+    opacity: 0.3 !important;
+  }
+
+  .enchanted-brush.brush-ambient {
+    opacity: 0.18 !important;
+  }
+
+  .enchanted-fairy,
+  .enchanted-fairy-dust {
+    display: none !important;
+  }
+}
+
+/* =========================================
+   FIN DE LA SECCIÓN 05
+
+   LA DANZA DEL TIEMPO ENCANTADO
+========================================= */
+
+/* =========================================
+   SECCIÓN 06 - EL CIELO NOS BENDICE
+   ANIMACIONES CELESTIALES
+========================================= */
+
+/* ANIMACIONES PRINCIPALES */
+
+@keyframes ceremonyReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+    filter: blur(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes ceremonyTitleGlow {
+  0%,
+  100% {
+    text-shadow:
+      0 2px 8px #0007,
+      0 0 12px #ffffff33;
+  }
+  50% {
+    text-shadow:
+      0 2px 8px #0007,
+      0 0 25px #ffffff66;
+  }
+}
+
+@keyframes ceremonyBackgroundMotion {
+  0%,
+  100% {
+    transform: scale(1.02) translate(0, 0);
+  }
+  50% {
+    transform: scale(1.08) translate(0.4%, -0.4%);
+  }
+}
+
+@keyframes ceremonyAmbientBreathing {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes ceremonyLineReveal {
+  from {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+/* ENCENDIDO DE LOS CRISTALES */
+
+@keyframes ceremonyGlassAwakening {
+  0% {
+    opacity: 0.14;
+    filter: brightness(0.55);
+  }
+  55% {
+    opacity: 1;
+    filter: brightness(1.5);
+  }
+  100% {
+    opacity: 1;
+    filter: brightness(1.08);
+  }
+}
+
+/* PINCELADAS DEL VITRAL */
+
+@keyframes ceremonySwirlDraw {
+  from {
+    stroke-dashoffset: var(--swirl-length, 350);
+    opacity: 0;
+  }
+  to {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+/* HALOS BLANCOS */
+
+@keyframes ceremonyHaloBreathing {
+  0%,
+  100% {
+    opacity: 0.55;
+    scale: 0.97;
+  }
+  50% {
+    opacity: var(--ceremony-light-intensity);
+    scale: 1.05;
+  }
+}
+
+/* ENTRADA DE RAYOS CELESTIALES */
+
+@keyframes ceremonyRaysReveal {
+  from {
+    opacity: 0;
+    scale: 0.85 1;
+  }
+  to {
+    opacity: 0.75;
+    scale: 1 1;
+  }
+}
+
+@keyframes ceremonyRayMovement {
+  0%,
+  100% {
+    opacity: 0.25;
+    rotate: -1deg;
+  }
+  50% {
+    opacity: 0.65;
+    rotate: 1deg;
+  }
+}
+
+/* APARICIÓN DE LA CRUZ */
+
+@keyframes ceremonyCrossReveal {
+  0% {
+    opacity: 0;
+    scale: 0.92;
+    filter: blur(8px);
+  }
+  65% {
+    opacity: 1;
+    scale: 1.03;
+    filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    scale: 1;
+    filter: blur(0);
+  }
+}
+
+@keyframes ceremonyCrossGlow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 4px #ffffff) drop-shadow(0 0 9px #fff0bd66);
+  }
+  50% {
+    filter: drop-shadow(0 0 7px #ffffff) drop-shadow(0 0 15px #fff0bd99);
+  }
+}
+
+@keyframes ceremonyCrossLightReveal {
+  from {
+    opacity: 0;
+    scale: 0.45;
+  }
+  to {
+    opacity: 0.8;
+    scale: 1;
+  }
+}
+
+/* ESTRELLAS DECORATIVAS */
+
+@keyframes ceremonySparkle {
+  0%,
+  100% {
+    opacity: 0.3;
+    scale: 0.8;
+  }
+  50% {
+    opacity: 1;
+    scale: 1.15;
+  }
+}
+
+/* PARTÍCULAS FLOTANTES */
+
+@keyframes ceremonyParticleFloat {
+  0% {
+    opacity: 0;
+    transform: translate(0, 18px) scale(0.65);
+  }
+  25% {
+    opacity: var(--particle-opacity, 0.65);
+  }
+  75% {
+    opacity: calc(var(--particle-opacity, 0.65) * 0.8);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--particle-drift, 8px), -55px) scale(1);
+  }
+}
+
+/* REVELACIÓN ARTÍSTICA DE LA HORA */
+
+@keyframes ceremonyTimeReveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+    filter: blur(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+/* =========================================
+   PREPARACIÓN DE LA SECCIÓN
+========================================= */
+
+.ceremony-ready .ceremony-reveal:not(.ceremony-visible) {
+  opacity: 0;
+}
+
+.ceremony-visible {
+  animation: ceremonyReveal 1.4s ease both;
+}
+
+/* ENCABEZADO */
+
+.ceremony-header.ceremony-visible {
+  animation: none;
+  opacity: 1;
+}
+
+.ceremony-header.ceremony-visible .ceremony-eyebrow {
+  animation: ceremonyReveal 1.2s ease both;
+}
+
+.ceremony-header.ceremony-visible .ceremony-title {
+  animation:
+    ceremonyReveal 1.7s ease 0.2s both,
+    ceremonyTitleGlow 7s ease-in-out 2s infinite;
+}
+
+.ceremony-visible .ceremony-divider span {
+  animation: ceremonyLineReveal 1.5s ease 0.5s both;
+}
+
+.ceremony-divider i {
+  animation: ceremonySparkle 6s ease-in-out infinite;
+}
+
+/* FONDO Y AMBIENTE */
+
+.ceremony-background {
+  animation: ceremonyBackgroundMotion 32s ease-in-out infinite;
+}
+
+.ceremony-ambient-light {
+  animation: ceremonyAmbientBreathing 9s ease-in-out infinite;
+}
+
+.ceremony-particle {
+  animation: ceremonyParticleFloat var(--particle-duration, 9s) ease-in-out
+    infinite;
+}
+
+/* =========================================
+   SECUENCIA DEL VITRAL
+========================================= */
+
+/* Estado inicial: cristales apagados */
+
+.ceremony-ready:not(.ceremony-awakened) .ceremony-glass-piece {
+  opacity: 0.14;
+  filter: brightness(0.55);
+}
+
+.ceremony-ready:not(.ceremony-awakened)
+  :is(
+    .ceremony-cross,
+    .ceremony-cross-light,
+    .ceremony-light-rays,
+    .ceremony-painted-swirls,
+    .ceremony-glass-celestial,
+    .ceremony-window-sparkles,
+    .ceremony-window-final-star
+  ) {
+  opacity: 0;
+}
+
+/* Encendido individual */
+
+.ceremony-awakened .ceremony-glass-piece {
+  animation: ceremonyGlassAwakening 1.8s ease-out var(--glass-delay, 0ms) both;
+}
+
+/* Dibujo de las pinceladas */
+
+.ceremony-awakened .ceremony-painted-swirls {
+  animation: ceremonyReveal 1.5s ease 1.5s both;
+}
+
+.ceremony-awakened .ceremony-swirl {
+  stroke-dasharray: var(--swirl-length, 350);
+  animation: ceremonySwirlDraw 2s ease 1.5s both;
+}
+
+/* Luna y estrellas */
+
+.ceremony-awakened .ceremony-glass-celestial {
+  animation: ceremonyReveal 1.4s ease 1.8s both;
+}
+
+.ceremony-awakened .ceremony-glass-star {
+  animation: ceremonySparkle 5s ease-in-out infinite;
+}
+
+.ceremony-glass-star:nth-child(2n) {
+  animation-delay: -2s;
+}
+
+/* Halo exterior del vitral */
+
+.ceremony-window-halo {
+  animation: ceremonyHaloBreathing 8s ease-in-out infinite;
+}
+
+/* Rayos de luz */
+
+.ceremony-awakened .ceremony-light-rays {
+  transform-box: fill-box;
+  transform-origin: center top;
+  animation: ceremonyRaysReveal 2.2s ease 1.6s both;
+}
+
+.ceremony-awakened .ceremony-ray {
+  animation: ceremonyRayMovement 8s ease-in-out infinite;
+}
+
+.ceremony-awakened .ray-center {
+  animation-delay: -2.5s;
+}
+
+.ceremony-awakened .ray-right {
+  animation-delay: -5s;
+}
+
+/* Cruz luminosa */
+
+.ceremony-awakened .ceremony-cross-light {
+  animation:
+    ceremonyCrossLightReveal 1.7s ease 2.4s both,
+    ceremonyHaloBreathing 7s ease-in-out 4.1s infinite;
+}
+
+.ceremony-awakened .ceremony-cross {
+  animation: ceremonyCrossReveal 1.8s ease 2.7s both;
+}
+
+.ceremony-awakened .ceremony-cross-shape {
+  animation: ceremonyCrossGlow 6s ease-in-out 4.5s infinite;
+}
+
+/* Destellos exteriores */
+
+.ceremony-awakened .ceremony-window-sparkles {
+  animation: ceremonyReveal 1.5s ease 3.4s both;
+}
+
+.ceremony-sparkle {
+  animation: ceremonySparkle 5s ease-in-out infinite;
+}
+
+.sparkle-a {
+  animation-delay: -0.5s;
+}
+.sparkle-b {
+  animation-delay: -1.8s;
+}
+.sparkle-c {
+  animation-delay: -3.1s;
+}
+.sparkle-d {
+  animation-delay: -4.4s;
+}
+
+/* Estrella inferior */
+
+.ceremony-awakened .ceremony-window-final-star {
+  animation: ceremonyReveal 1.4s ease 3.9s both;
+}
+
+.ceremony-window-final-star text {
+  animation: ceremonySparkle 6s ease-in-out infinite;
+}
+
+/* =========================================
+   INFORMACIÓN DE LA CEREMONIA
+========================================= */
+
+.ceremony-information.ceremony-visible {
+  animation: none;
+  opacity: 1;
+}
+
+.ceremony-visible .ceremony-event-label {
+  animation: ceremonyReveal 1.1s ease both;
+}
+
+.ceremony-visible .ceremony-event-title {
+  animation: ceremonyReveal 1.5s ease 0.2s both;
+}
+
+.ceremony-visible .ceremony-place-type {
+  animation: ceremonyReveal 1.2s ease 0.45s both;
+}
+
+.ceremony-visible .ceremony-place-name {
+  animation: ceremonyReveal 1.5s ease 0.6s both;
+}
+
+.ceremony-visible .ceremony-date {
+  animation: ceremonyReveal 1.2s ease 0.8s both;
+}
+
+/* Hora iluminada */
+
+.ceremony-visible .ceremony-time-halo {
+  animation:
+    ceremonyCrossLightReveal 1.8s ease 0.9s both,
+    ceremonyHaloBreathing 8s ease-in-out 2.7s infinite;
+}
+
+.ceremony-visible .ceremony-time-number {
+  animation: ceremonyTimeReveal 1.6s ease 1s both;
+}
+
+.ceremony-visible .ceremony-time-period {
+  animation: ceremonyReveal 1.2s ease 1.35s both;
+}
+
+.ceremony-time-sparkle {
+  animation: ceremonySparkle 6s ease-in-out infinite;
+}
+
+.time-sparkle-right {
+  animation-delay: -3s;
+}
+
+/* MENSAJE FINAL */
+
+.ceremony-visible .ceremony-invitation-message {
+  animation: ceremonyReveal 1.5s ease both;
+}
+
+.ceremony-visible .ceremony-location-button {
+  animation: ceremonyReveal 1.3s ease 0.3s both;
+}
+
+.ceremony-ending-star {
+  animation: ceremonySparkle 6s ease-in-out infinite;
+}
+
+/* =========================================
+   OPTIMIZACIÓN FUERA DE PANTALLA
+========================================= */
+
+.ceremony-section:not(.ceremony-in-view)
+  :is(
+    .ceremony-background,
+    .ceremony-ambient-light,
+    .ceremony-particle,
+    .ceremony-window-halo,
+    .ceremony-glass-star,
+    .ceremony-ray,
+    .ceremony-cross-shape,
+    .ceremony-sparkle,
+    .ceremony-window-final-star text,
+    .ceremony-time-halo,
+    .ceremony-time-sparkle,
+    .ceremony-ending-star,
+    .ceremony-divider i,
+    .ceremony-title
+  ) {
+  animation-play-state: paused;
+}
+
+/* =========================================
+   OPTIMIZACIÓN MÓVIL
+========================================= */
+
+@media (max-width: 600px) {
+  .ceremony-background {
+    animation-duration: 38s;
+  }
+
+  .ceremony-sparkle {
+    animation-duration: 7s;
+  }
+
+  .ceremony-awakened .ceremony-ray {
+    animation-duration: 11s;
+  }
+
+  .ceremony-particle {
+    filter: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .ceremony-ray.ray-right {
+    display: none;
+  }
+}
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ceremony-section,
+  .ceremony-section *,
+  .ceremony-section *::before,
+  .ceremony-section *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .ceremony-reveal,
+  .ceremony-glass-piece,
+  .ceremony-cross,
+  .ceremony-cross-light,
+  .ceremony-light-rays,
+  .ceremony-painted-swirls,
+  .ceremony-glass-celestial,
+  .ceremony-window-sparkles,
+  .ceremony-window-final-star {
+    opacity: 1 !important;
+  }
+
+  .ceremony-swirl {
+    stroke-dasharray: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+
+  .ceremony-particles {
+    display: none !important;
+  }
+
+  .ceremony-glass-piece {
+    filter: brightness(1.08) !important;
+  }
+}
+
+/* FIN DE LA SECCIÓN 06 */
+
+/* =========================================
+   SECCIÓN 06 - ANIMACIONES EDITORIALES
+========================================= */
+
+/* REVELACIÓN SUAVE DE LOS TEXTOS */
+
+@keyframes ceremonyEditorialReveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* TRAZADO VERTICAL */
+
+@keyframes ceremonyEditorialVertical {
+  from {
+    opacity: 0;
+    transform: scaleY(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+/* TRAZADO HORIZONTAL */
+
+@keyframes ceremonyEditorialHorizontal {
+  from {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+/* RESPLANDOR DORADO */
+
+@keyframes ceremonyScriptGlow {
+  0%,
+  100% {
+    text-shadow: 0 0 8px #e9c77d22;
+  }
+  50% {
+    text-shadow: 0 0 17px #e9c77d44;
+  }
+}
+
+/* =========================================
+   ENCABEZADO
+========================================= */
+
+.ceremony-header.ceremony-visible .ceremony-editorial-line {
+  animation: ceremonyEditorialVertical 1.5s ease both;
+}
+
+.ceremony-header.ceremony-visible .ceremony-title-first {
+  animation: ceremonyEditorialReveal 1.3s ease 0.15s both;
+}
+
+.ceremony-header.ceremony-visible .ceremony-title-script {
+  animation:
+    ceremonyEditorialReveal 1.6s ease 0.35s both,
+    ceremonyScriptGlow 8s ease-in-out 2s infinite;
+}
+
+.ceremony-header.ceremony-visible .ceremony-editorial-intro {
+  animation: ceremonyEditorialReveal 1.4s ease 0.65s both;
+}
+
+/* =========================================
+   INFORMACIÓN DE LA PARROQUIA
+========================================= */
+
+.ceremony-information.ceremony-visible .ceremony-event-label {
+  animation: ceremonyEditorialReveal 1.1s ease both;
+}
+
+.ceremony-information.ceremony-visible .ceremony-place-type {
+  animation: ceremonyEditorialReveal 1.2s ease 0.2s both;
+}
+
+.ceremony-information.ceremony-visible .ceremony-place-name {
+  animation: ceremonyEditorialReveal 1.5s ease 0.4s both;
+}
+
+/* =========================================
+   LÍNEAS DORADAS DEL HORARIO
+========================================= */
+
+.ceremony-information.ceremony-visible .ceremony-schedule::before,
+.ceremony-information.ceremony-visible .ceremony-schedule::after {
+  animation: ceremonyEditorialHorizontal 1.6s ease 0.5s both;
+}
+
+.ceremony-information.ceremony-visible .ceremony-schedule-divider {
+  animation: ceremonyEditorialVertical 1.5s ease 0.75s both;
+}
+
+/* FECHA */
+
+.ceremony-information.ceremony-visible .ceremony-schedule-date {
+  animation: ceremonyEditorialReveal 1.5s ease 0.65s both;
+}
+
+.ceremony-information.ceremony-visible .ceremony-date-number {
+  animation: ceremonyEditorialReveal 1.4s ease 0.85s both;
+}
+
+/* HORARIO */
+
+.ceremony-information.ceremony-visible
+  .ceremony-time-composition
+  > .ceremony-schedule-label {
+  animation: ceremonyEditorialReveal 1.2s ease 0.65s both;
+}
+
+.ceremony-information.ceremony-visible .ceremony-time-number {
+  animation: ceremonyTimeReveal 1.5s ease 0.85s both;
+}
+
+.ceremony-information.ceremony-visible .ceremony-time-period {
+  animation: ceremonyEditorialReveal 1.2s ease 1.1s both;
+}
+
+.ceremony-information.ceremony-visible .ceremony-time-halo {
+  animation:
+    ceremonyCrossLightReveal 1.5s ease 0.75s both,
+    ceremonyHaloBreathing 8s ease-in-out 2.25s infinite;
+}
+
+/* =========================================
+   UBICACIÓN
+========================================= */
+
+.ceremony-footer.ceremony-visible .ceremony-location-area {
+  animation: ceremonyEditorialReveal 1.3s ease both;
+}
+
+/* =========================================
+   FIRMA ARTÍSTICA
+========================================= */
+
+.ceremony-footer.ceremony-visible .ceremony-signature-line {
+  animation: ceremonyEditorialVertical 1.3s ease 0.4s both;
+}
+
+.ceremony-footer.ceremony-visible .ceremony-monogram {
+  animation:
+    ceremonyEditorialReveal 1.5s ease 0.5s both,
+    ceremonyScriptGlow 8s ease-in-out 2s infinite;
+}
+
+.ceremony-footer.ceremony-visible .ceremony-signature-message {
+  animation: ceremonyEditorialReveal 1.4s ease 0.75s both;
+}
+
+/* PAUSAR RESPLANDORES FUERA DE PANTALLA */
+
+.ceremony-section:not(.ceremony-in-view) .ceremony-title-script,
+.ceremony-section:not(.ceremony-in-view) .ceremony-monogram {
+  animation-play-state: paused;
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+  #ceremonia-religiosa *,
+  #ceremonia-religiosa *::before,
+  #ceremonia-religiosa *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .ceremony-editorial-line,
+  .ceremony-editorial-title,
+  .ceremony-editorial-intro,
+  .ceremony-schedule-date,
+  .ceremony-schedule-divider,
+  .ceremony-signature-line,
+  .ceremony-monogram,
+  .ceremony-signature-message {
+    opacity: 1 !important;
+  }
+}
+
+/* FIN DE LAS ANIMACIONES EDITORIALES */
+
+/* =========================================
+   REFLEJO DEL BOTÓN DE UBICACIÓN
+========================================= */
+
+@keyframes ceremonyButtonShimmer {
+  0%,
+  55% {
+    left: -80%;
+  }
+
+  85%,
+  100% {
+    left: 140%;
+  }
+}
+
+@keyframes ceremonyLocationGlow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 3px #e9c77d44);
+  }
+
+  50% {
+    filter: drop-shadow(0 0 7px #e9c77d88);
+  }
+}
+
+.ceremony-location-button:not(:disabled) .ceremony-button-shine::after {
+  animation: ceremonyButtonShimmer 7s ease-in-out infinite;
+}
+
+.ceremony-location-button:not(:disabled) .ceremony-location-icon {
+  animation: ceremonyLocationGlow 5s ease-in-out infinite;
+}
+
+.ceremony-section:not(.ceremony-in-view) .ceremony-button-shine::after,
+.ceremony-section:not(.ceremony-in-view) .ceremony-location-icon {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ceremony-button-shine::after,
+  .ceremony-location-icon {
+    animation: none !important;
+  }
+}
+
+/* =========================================
+   VITRAL CELESTIAL REALISTA
+   ANIMACIONES CINEMATOGRÁFICAS
+========================================= */
+
+/* ENCENDIDO DESCENDENTE */
+
+@keyframes realisticGlassAwakening {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+
+/* RECUPERACIÓN DEL COLOR ORIGINAL */
+
+@keyframes realisticGlassBaseLight {
+  from {
+    filter: brightness(0.35) saturate(0.8);
+  }
+  to {
+    filter: brightness(var(--glass-brightness)) drop-shadow(0 12px 15px #0006)
+      drop-shadow(0 0 9px #e9c77d22);
+  }
+}
+
+/* BARRIDO LUMINOSO */
+
+@keyframes realisticGlassSweep {
+  0% {
+    opacity: 0;
+    background-position: center bottom;
+  }
+  15% {
+    opacity: 0.8;
+  }
+  80% {
+    opacity: 0.65;
+  }
+  100% {
+    opacity: 0;
+    background-position: center top;
+  }
+}
+
+/* RESPIRACIÓN DE HALOS */
+
+@keyframes realisticGlassAura {
+  0%,
+  100% {
+    opacity: 0.45;
+    scale: 0.97;
+  }
+  50% {
+    opacity: var(--glass-aura-intensity);
+    scale: 1.06;
+  }
+}
+
+/* LUCES DE LOS CRISTALES */
+
+@keyframes realisticCrystalIgnition {
+  0% {
+    opacity: 0;
+    scale: 0.6;
+  }
+  45% {
+    opacity: 0.85;
+    scale: 1.08;
+  }
+  100% {
+    opacity: 0.28;
+    scale: 1;
+  }
+}
+
+@keyframes realisticCrystalBreathing {
+  0%,
+  100% {
+    opacity: 0.22;
+  }
+  50% {
+    opacity: 0.48;
+  }
+}
+
+/* APARICIÓN DE LOS RAYOS */
+
+@keyframes realisticRayReveal {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: var(--glass-ray-intensity);
+  }
+}
+
+@keyframes realisticRayBreathing {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.75;
+  }
+}
+
+/* DESTELLOS */
+
+@keyframes realisticGlassSparkle {
+  0%,
+  100% {
+    opacity: 0.2;
+    scale: 0.75;
+  }
+  50% {
+    opacity: 0.9;
+    scale: 1.12;
+  }
+}
+
+/* POLVO FLOTANTE */
+
+@keyframes realisticGlassDustFloat {
+  0% {
+    opacity: 0;
+    transform: translate(0, 15px);
+  }
+  25% {
+    opacity: 0.75;
+  }
+  75% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--glass-dust-drift, 10px), -45px);
+  }
+}
+
+/* =========================================
+   ESTADO INICIAL
+========================================= */
+
+.ceremony-ready:not(.ceremony-awakened) .realistic-glass-base {
+  filter: brightness(0.35) saturate(0.8);
+}
+
+.ceremony-ready:not(.ceremony-awakened) .realistic-glass-lit {
+  clip-path: inset(0 0 100% 0);
+}
+
+.ceremony-ready:not(.ceremony-awakened)
+  :is(
+    .realistic-glass-reflections,
+    .realistic-glass-rays,
+    .realistic-glass-sparkles,
+    .realistic-glass-ornament
+  ) {
+  opacity: 0;
+}
+
+/* =========================================
+   ACTIVACIÓN DEL VITRAL
+========================================= */
+
+.ceremony-awakened .realistic-glass-lit {
+  animation: realisticGlassAwakening 4.2s linear both;
+}
+
+.ceremony-awakened .realistic-glass-base {
+  animation: realisticGlassBaseLight 1.8s ease 3s both;
+}
+
+.ceremony-awakened .realistic-glass-sweep {
+  animation: realisticGlassSweep 4.2s linear both;
+}
+
+/* HALOS */
+
+.realistic-glass-aura {
+  animation: realisticGlassAura 9s ease-in-out infinite;
+}
+
+.aura-gold {
+  animation-delay: -4s;
+}
+
+/* ENCENDIDO DE REFLEJOS */
+
+.ceremony-awakened .glass-reflection {
+  animation:
+    realisticCrystalIgnition 1.8s ease var(--crystal-delay, 0s) both,
+    realisticCrystalBreathing var(--crystal-duration, 8s) ease-in-out
+      calc(var(--crystal-delay, 0s) + 1.8s) infinite;
+}
+
+/* SECUENCIA DE ENCENDIDO */
+
+.reflection-rosette {
+  --crystal-delay: 0.65s;
+  --crystal-duration: 8s;
+}
+
+.reflection-moon {
+  --crystal-delay: 1.6s;
+  --crystal-duration: 10s;
+}
+
+.reflection-star-one {
+  --crystal-delay: 1.25s;
+  --crystal-duration: 7s;
+}
+
+.reflection-star-two {
+  --crystal-delay: 1.95s;
+  --crystal-duration: 9s;
+}
+
+.reflection-swirl {
+  --crystal-delay: 2.2s;
+  --crystal-duration: 11s;
+}
+
+.reflection-star-three {
+  --crystal-delay: 2.75s;
+  --crystal-duration: 8s;
+}
+
+.reflection-sun-one {
+  --crystal-delay: 3.35s;
+  --crystal-duration: 10s;
+}
+
+.reflection-sun-two {
+  --crystal-delay: 3.7s;
+  --crystal-duration: 9s;
+}
+
+/* RAYOS CELESTIALES */
+
+.ceremony-awakened .realistic-glass-rays {
+  animation: realisticRayReveal 2.5s ease 1.4s both;
+}
+
+.glass-light-ray {
+  animation: realisticRayBreathing 10s ease-in-out infinite;
+}
+
+.glass-light-ray.ray-two {
+  animation-delay: -2s;
+}
+
+.glass-light-ray.ray-three {
+  animation-delay: -4s;
+}
+
+.glass-light-ray.ray-four {
+  animation-delay: -6s;
+}
+
+.glass-light-ray.ray-five {
+  animation-delay: -8s;
+}
+
+/* DESTELLOS EXTERIORES */
+
+.ceremony-awakened .realistic-glass-sparkles {
+  animation: ceremonyReveal 2s ease 2.8s both;
+}
+
+.glass-sparkle {
+  animation: realisticGlassSparkle 6s ease-in-out infinite;
+}
+
+.glass-sparkle-two {
+  animation-delay: -1.5s;
+}
+
+.glass-sparkle-three {
+  animation-delay: -3s;
+}
+
+.glass-sparkle-four {
+  animation-delay: -4.5s;
+}
+
+.glass-sparkle-five {
+  animation-delay: -2s;
+}
+
+.glass-sparkle-six {
+  animation-delay: -5s;
+}
+
+/* PARTÍCULAS FLOTANTES */
+
+.glass-dust-particle {
+  animation: realisticGlassDustFloat var(--glass-dust-duration, 8s) ease-in-out
+    infinite;
+}
+
+/* ORNAMENTO FINAL */
+
+.ceremony-awakened .realistic-glass-ornament {
+  animation: ceremonyReveal 1.6s ease 3.6s both;
+}
+
+.realistic-glass-ornament i {
+  animation: realisticGlassSparkle 7s ease-in-out infinite;
+}
+
+/* =========================================
+   RENDIMIENTO
+========================================= */
+
+.ceremony-section:not(.ceremony-in-view)
+  :is(
+    .realistic-glass-aura,
+    .glass-reflection,
+    .glass-light-ray,
+    .glass-sparkle,
+    .glass-dust-particle,
+    .realistic-glass-ornament i
+  ) {
+  animation-play-state: paused;
+}
+
+/* MOVIMIENTO REDUCIDO */
+
+@media (prefers-reduced-motion: reduce) {
+  #ceremonia-religiosa .realistic-glass-lit {
+    clip-path: inset(0) !important;
+  }
+
+  #ceremonia-religiosa .realistic-glass-base {
+    filter: brightness(1.08) !important;
+  }
+
+  #ceremonia-religiosa .realistic-glass-reflections,
+  #ceremonia-religiosa .realistic-glass-ornament,
+  #ceremonia-religiosa .realistic-glass-sparkles {
+    opacity: 1 !important;
+  }
+
+  #ceremonia-religiosa .realistic-glass-rays {
+    opacity: 0.4 !important;
+  }
+
+  .realistic-glass-sweep,
+  .realistic-glass-dust {
+    display: none !important;
+  }
+
+  .realistic-glass-scene * {
+    animation: none !important;
+  }
+}
+
+/* FIN DE LAS ANIMACIONES DEL VITRAL */
+
+/* =========================================
+   CRUZ CELESTIAL - ANIMACIONES
+========================================= */
+
+/* APARICIÓN DE LA CRUZ */
+
+@keyframes parishCrossReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+    filter: blur(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+}
+
+/* ENCENDIDO DEL HALO */
+
+@keyframes parishHaloIgnition {
+  0% {
+    opacity: 0;
+    scale: 0.55;
+  }
+
+  50% {
+    opacity: 1;
+    scale: 1.08;
+  }
+
+  100% {
+    opacity: 0.85;
+    scale: 1;
+  }
+}
+
+/* RESPIRACIÓN LUMINOSA */
+
+@keyframes parishHaloBreathing {
+  0%,
+  100% {
+    opacity: 0.55;
+    scale: 0.96;
+  }
+
+  50% {
+    opacity: 0.95;
+    scale: 1.06;
+  }
+}
+
+/* ILUMINACIÓN DE LA CRUZ */
+
+@keyframes parishCrossGlow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 3px #ffffff) drop-shadow(0 0 7px #fff0bd66);
+  }
+
+  50% {
+    filter: drop-shadow(0 0 5px #ffffff) drop-shadow(0 0 13px #fff0bd99);
+  }
+}
+
+/* RAYOS CELESTIALES */
+
+@keyframes parishRaysGlow {
+  0%,
+  100% {
+    opacity: 0.15;
+  }
+
+  50% {
+    opacity: 0.4;
+  }
+}
+
+/* DESTELLOS */
+
+@keyframes parishSparkleTwinkle {
+  0%,
+  100% {
+    opacity: 0.2;
+    scale: 0.85;
+  }
+
+  50% {
+    opacity: 1;
+    scale: 1.1;
+  }
+}
+
+/* =========================================
+   ACTIVACIÓN AL LLEGAR A LA INFORMACIÓN
+========================================= */
+
+.ceremony-information.ceremony-visible .ceremony-parish-cross {
+  animation: parishCrossReveal 1.8s ease both;
+}
+
+.ceremony-information.ceremony-visible .parish-cross-halo {
+  animation:
+    parishHaloIgnition 2s ease both,
+    parishHaloBreathing 7s ease-in-out 2s infinite;
+}
+
+.ceremony-information.ceremony-visible .parish-cross-shape {
+  animation: parishCrossGlow 6s ease-in-out 1.8s infinite;
+}
+
+.ceremony-information.ceremony-visible .parish-cross-rays {
+  animation: parishRaysGlow 8s ease-in-out infinite;
+}
+
+.ceremony-information.ceremony-visible .parish-cross-divider {
+  animation: ceremonyEditorialVertical 1.4s ease 0.3s both;
+}
+
+/* DESTELLOS ALTERNADOS */
+
+.ceremony-information.ceremony-visible .parish-sparkle {
+  animation: parishSparkleTwinkle 5s ease-in-out infinite;
+}
+
+.parish-sparkle.sparkle-one {
+  animation-delay: -0.5s;
+}
+
+.parish-sparkle.sparkle-two {
+  animation-delay: -2s;
+}
+
+.parish-sparkle.sparkle-three {
+  animation-delay: -3.5s;
+}
+
+/* =========================================
+   OPTIMIZACIÓN FUERA DE PANTALLA
+========================================= */
+
+.ceremony-section:not(.ceremony-in-view)
+  :is(
+    .parish-cross-halo,
+    .parish-cross-shape,
+    .parish-cross-rays,
+    .parish-sparkle
+  ) {
+  animation-play-state: paused;
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+  #ceremonia-religiosa .ceremony-parish-cross,
+  #ceremonia-religiosa .parish-cross-svg *,
+  #ceremonia-religiosa .parish-cross-divider {
+    animation: none !important;
+  }
+
+  .parish-cross-halo {
+    opacity: 0.85;
+  }
+
+  .parish-cross-shape {
+    opacity: 1;
+  }
+}
+
+/* FIN DE LAS ANIMACIONES DE LA CRUZ */
+
+/* =========================================
+   SECCIÓN 07 - ANIMACIONES REALES
+   EL CASTILLO BAJO LAS ESTRELLAS
+========================================= */
+
+/* APARICIÓN GENERAL */
+
+@keyframes receptionReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* MOVIMIENTO PICTÓRICO DEL FONDO */
+
+@keyframes receptionBackgroundMotion {
+  0%,
+  100% {
+    transform: scale(1.02);
+  }
+  50% {
+    transform: scale(1.08) translateY(-0.4%);
+  }
+}
+
+/* RESPIRACIÓN DE LA LUZ */
+
+@keyframes receptionHaloBreathing {
+  0%,
+  100% {
+    opacity: 0.45;
+    scale: 0.97;
+  }
+  50% {
+    opacity: 0.9;
+    scale: 1.05;
+  }
+}
+
+/* ESTRELLAS AMBIENTALES */
+
+@keyframes receptionStarTwinkle {
+  0%,
+  100% {
+    opacity: 0.18;
+    scale: 0.75;
+  }
+  50% {
+    opacity: 1;
+    scale: 1.12;
+  }
+}
+
+/* =========================================
+   ILUMINACIÓN DEL CASTILLO
+========================================= */
+
+@keyframes castleAwakening {
+  from {
+    filter: brightness(0.55);
+    opacity: 0.85;
+  }
+  to {
+    filter: brightness(var(--royal-castle-brightness))
+      drop-shadow(0 10px 18px #0005);
+    opacity: 1;
+  }
+}
+
+@keyframes castleWindowIgnition {
+  0% {
+    opacity: 0;
+    scale: 0.65;
+  }
+  50% {
+    opacity: 0.95;
+    scale: 1.08;
+  }
+  100% {
+    opacity: 0.4;
+    scale: 1;
+  }
+}
+
+@keyframes castleWindowBreathing {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.65;
+  }
+}
+
+/* =========================================
+   APERTURA CINEMATOGRÁFICA
+========================================= */
+
+@keyframes castleGateOpenLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-32%);
+  }
+}
+
+@keyframes castleGateOpenRight {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(32%);
+  }
+}
+
+/* DESTELLO CENTRAL */
+
+@keyframes castleGateIgnition {
+  0% {
+    opacity: 0;
+    scale: 1 0.65;
+  }
+  35% {
+    opacity: 1;
+    scale: 1.8 1;
+  }
+  100% {
+    opacity: 0;
+    scale: 3 1;
+  }
+}
+
+/* POLVO MÁGICO */
+
+@keyframes castleDustFloat {
+  0% {
+    opacity: 0;
+    transform: translate(0, 15px);
+  }
+  30% {
+    opacity: 0.85;
+  }
+  75% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--castle-drift, 10px), -55px);
+  }
+}
+
+/* =========================================
+   TRAZADO DE LOS MARCOS
+========================================= */
+
+@keyframes royalFrameDraw {
+  0% {
+    opacity: 0;
+    clip-path: inset(0 50% 0 50%);
+  }
+  100% {
+    opacity: 1;
+    clip-path: inset(0);
+  }
+}
+
+@keyframes royalInnerFrameReveal {
+  from {
+    opacity: 0;
+    scale: 0.96;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+@keyframes royalCornerReveal {
+  from {
+    opacity: 0;
+    filter: brightness(1.7);
+  }
+  to {
+    opacity: 1;
+    filter: brightness(1);
+  }
+}
+
+@keyframes royalCornerGlow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 3px #e9c77d44);
+  }
+  50% {
+    filter: drop-shadow(0 0 7px #fff0bd88);
+  }
+}
+
+/* TRAZADO DE LÍNEAS DECORATIVAS */
+
+@keyframes royalLineDraw {
+  from {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+/* =========================================
+   ANIMACIONES DEL BOTÓN
+========================================= */
+
+@keyframes receptionButtonShine {
+  0%,
+  55% {
+    left: -80%;
+  }
+  90%,
+  100% {
+    left: 140%;
+  }
+}
+
+@keyframes receptionButtonGlow {
+  0%,
+  100% {
+    filter: brightness(1);
+    box-shadow:
+      0 8px 25px #0005,
+      inset 0 0 0 4px #e9c77d16;
+  }
+  35% {
+    filter: brightness(1.55);
+    box-shadow:
+      0 0 22px #ffffff55,
+      0 0 38px #e9c77d66;
+  }
+}
+
+@keyframes receptionClickSpark {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.3);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--spark-x, 0px), var(--spark-y, 0px))
+      rotate(var(--spark-rotation, 45deg)) scale(0.2);
+  }
+}
+
+/* =========================================
+   ESTADO INICIAL
+========================================= */
+
+#recepcion.reception-ready .reception-reveal:not(.reception-visible) {
+  opacity: 0;
+}
+
+#recepcion.reception-ready:not(.castle-awakened) .gate-leaf-left,
+#recepcion.reception-ready:not(.castle-awakened) .gate-leaf-right {
+  transform: translateX(0);
+}
+
+#recepcion.reception-ready:not(.castle-awakened) .castle-image {
+  filter: brightness(0.55);
+}
+
+#recepcion.reception-ready:not(.castle-awakened)
+  :is(
+    .castle-window-light,
+    .castle-moon-glow,
+    .castle-entrance-glow,
+    .castle-sparkles
+  ) {
+  opacity: 0;
+}
+
+/* =========================================
+   AMBIENTE CONTINUO
+========================================= */
+
+.reception-background {
+  animation: receptionBackgroundMotion 35s ease-in-out infinite;
+}
+
+.reception-ambient-light,
+.castle-aura {
+  animation: receptionHaloBreathing 9s ease-in-out infinite;
+}
+
+.castle-aura-gold {
+  animation-delay: -4s;
+}
+
+.reception-star {
+  animation: receptionStarTwinkle var(--reception-star-duration, 7s) ease-in-out
+    infinite;
+}
+
+/* =========================================
+   ACTIVACIÓN DE LA ESCENA
+========================================= */
+
+.castle-awakened .castle-image {
+  animation: castleAwakening 3.6s ease 0.3s both;
+}
+
+.castle-awakened .gate-leaf-left {
+  animation: castleGateOpenLeft 3.4s cubic-bezier(0.55, 0.05, 0.2, 1) 0.6s both;
+}
+
+.castle-awakened .gate-leaf-right {
+  animation: castleGateOpenRight 3.4s cubic-bezier(0.55, 0.05, 0.2, 1) 0.6s both;
+}
+
+.castle-awakened .castle-gate-ignition {
+  animation: castleGateIgnition 1.8s ease 0.1s both;
+}
+
+/* ENCENDIDO DE LAS VENTANAS */
+
+.castle-awakened .castle-window-light {
+  animation:
+    castleWindowIgnition 1.6s ease var(--window-delay, 1s) both,
+    castleWindowBreathing var(--window-duration, 7s) ease-in-out
+      calc(var(--window-delay, 1s) + 1.6s) infinite;
+}
+
+.window-one {
+  --window-delay: 0.8s;
+  --window-duration: 7s;
+}
+
+.window-two {
+  --window-delay: 1.1s;
+  --window-duration: 8s;
+}
+
+.window-three {
+  --window-delay: 1.5s;
+  --window-duration: 7.5s;
+}
+
+.window-four {
+  --window-delay: 1.7s;
+  --window-duration: 9s;
+}
+
+.window-five {
+  --window-delay: 2s;
+  --window-duration: 8.5s;
+}
+
+.window-six {
+  --window-delay: 2.2s;
+  --window-duration: 7s;
+}
+
+.window-seven {
+  --window-delay: 2.5s;
+  --window-duration: 9s;
+}
+
+.window-eight {
+  --window-delay: 2.8s;
+  --window-duration: 8s;
+}
+
+/* LUNA Y ENTRADA */
+
+.castle-awakened .castle-moon-glow {
+  animation:
+    receptionReveal 2s ease 1.2s both,
+    castleWindowBreathing 9s ease-in-out 3.2s infinite;
+}
+
+.castle-awakened .castle-entrance-glow {
+  animation:
+    receptionReveal 2s ease 2.4s both,
+    castleWindowBreathing 7s ease-in-out 4.4s infinite;
+}
+
+/* DESTELLOS Y POLVO CELESTIAL */
+
+.castle-awakened .castle-sparkles {
+  animation: receptionReveal 1.8s ease 2.5s both;
+}
+
+.castle-sparkle {
+  animation: receptionStarTwinkle 6s ease-in-out infinite;
+}
+
+.castle-sparkle-two {
+  animation-delay: -1s;
+}
+.castle-sparkle-three {
+  animation-delay: -2s;
+}
+.castle-sparkle-four {
+  animation-delay: -3s;
+}
+.castle-sparkle-five {
+  animation-delay: -4s;
+}
+.castle-sparkle-six {
+  animation-delay: -5s;
+}
+
+.castle-particle {
+  animation: castleDustFloat var(--castle-duration, 9s) ease-in-out infinite;
+}
+
+/* =========================================
+   APARICIÓN DE LOS TEXTOS
+========================================= */
+
+#recepcion .reception-visible {
+  animation: receptionReveal 1.5s ease both;
+}
+
+.reception-header.reception-visible {
+  animation: none !important;
+  opacity: 1;
+}
+
+.reception-visible .reception-title {
+  animation: receptionReveal 1.6s ease both;
+}
+
+.reception-visible .reception-royal-divider {
+  animation: royalLineDraw 1.5s ease 0.3s both;
+}
+
+.reception-visible .reception-intro {
+  animation: receptionReveal 1.5s ease 0.6s both;
+}
+
+/* =========================================
+   REVELACIÓN DE LOS MARCOS
+========================================= */
+
+#recepcion .reception-frame.reception-visible {
+  animation: none;
+  opacity: 1;
+}
+
+.reception-visible .reception-frame-border {
+  animation: royalFrameDraw 1.4s ease both;
+}
+
+.reception-visible .reception-frame-inner {
+  animation: royalInnerFrameReveal 1.5s ease 0.35s both;
+}
+
+.reception-visible .royal-corner {
+  animation:
+    royalCornerReveal 1s ease 0.7s both,
+    royalCornerGlow 7s ease-in-out 1.7s infinite;
+}
+
+.reception-visible .reception-frame-label {
+  animation: receptionReveal 1.2s ease 0.35s both;
+}
+
+.reception-visible .reception-venue-first {
+  animation: receptionReveal 1.5s ease 0.55s both;
+}
+
+.reception-visible .reception-venue-second {
+  animation: receptionReveal 1.6s ease 0.75s both;
+}
+
+.reception-visible .reception-venue-ornament {
+  animation: receptionReveal 1.3s ease 1s both;
+}
+
+.reception-frame-sparkle {
+  animation: receptionStarTwinkle 6s ease-in-out infinite;
+}
+
+/* HORARIO */
+
+.reception-visible .reception-time-number {
+  animation: receptionReveal 1.6s ease 0.6s both;
+}
+
+.reception-visible .reception-time-period {
+  animation: receptionReveal 1.2s ease 0.9s both;
+}
+
+.reception-time-halo {
+  animation: receptionHaloBreathing 8s ease-in-out infinite;
+}
+
+.reception-time-star {
+  animation: receptionStarTwinkle 6s ease-in-out infinite;
+}
+
+.time-star-right {
+  animation-delay: -3s;
+}
+
+/* DIRECCIÓN */
+
+.reception-visible .reception-address-symbol {
+  animation: receptionReveal 1.4s ease 0.3s both;
+}
+
+.reception-visible .reception-address-street {
+  animation: receptionReveal 1.3s ease 0.5s both;
+}
+
+.reception-visible .reception-address-city {
+  animation: receptionReveal 1.3s ease 0.65s both;
+}
+
+.reception-visible .reception-address-state {
+  animation: receptionReveal 1.3s ease 0.8s both;
+}
+
+.reception-visible .reception-address-postal {
+  animation: receptionReveal 1.3s ease 0.95s both;
+}
+
+/* =========================================
+   EFECTO PREMIUM DEL BOTÓN
+========================================= */
+
+.reception-button-shine::after {
+  animation: receptionButtonShine 7s ease-in-out infinite;
+}
+
+#receptionLocationButton.is-sparkling {
+  animation: receptionButtonGlow 0.85s ease both;
+}
+
+.reception-click-spark {
+  animation: receptionClickSpark var(--spark-duration, 850ms) ease-out both;
+}
+
+/* =========================================
+   FIRMA Y CIERRE
+========================================= */
+
+.reception-visible .reception-footer-ornament {
+  animation: royalLineDraw 1.5s ease both;
+}
+
+.reception-visible .reception-farewell-message {
+  animation: receptionReveal 1.5s ease 0.3s both;
+}
+
+.reception-visible .reception-signature-caption {
+  animation: receptionReveal 1.3s ease 0.7s both;
+}
+
+.reception-visible .reception-signature-name {
+  animation: receptionReveal 1.7s ease 0.9s both;
+}
+
+.reception-visible .reception-signature-line {
+  animation: royalLineDraw 1.4s ease 1.2s both;
+}
+
+/* =========================================
+   OPTIMIZACIÓN FUERA DE PANTALLA
+========================================= */
+
+#recepcion:not(.reception-in-view)
+  :is(
+    .reception-background,
+    .reception-ambient-light,
+    .reception-star,
+    .castle-aura,
+    .castle-window-light,
+    .castle-moon-glow,
+    .castle-entrance-glow,
+    .castle-sparkle,
+    .castle-particle,
+    .royal-corner,
+    .reception-frame-sparkle,
+    .reception-time-halo,
+    .reception-time-star
+  ) {
+  animation-play-state: paused;
+}
+
+#recepcion:not(.reception-in-view) .reception-button-shine::after {
+  animation-play-state: paused;
+}
+
+/* OPTIMIZACIÓN MÓVIL */
+
+@media (max-width: 600px) {
+  .reception-background {
+    animation-duration: 42s;
+  }
+
+  .castle-sparkle {
+    animation-duration: 8s;
+  }
+
+  .reception-visible .royal-corner {
+    animation: royalCornerReveal 1s ease 0.7s both;
+  }
+}
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  #recepcion *,
+  #recepcion *::before,
+  #recepcion *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  #recepcion .reception-reveal {
+    opacity: 1 !important;
+  }
+
+  #recepcion .gate-leaf-left {
+    transform: translateX(-32%) !important;
+  }
+
+  #recepcion .gate-leaf-right {
+    transform: translateX(32%) !important;
+  }
+
+  #recepcion .castle-image {
+    filter: brightness(1.05) !important;
+    opacity: 1 !important;
+  }
+
+  #recepcion .castle-window-light,
+  #recepcion .castle-moon-glow,
+  #recepcion .castle-entrance-glow {
+    opacity: 0.4 !important;
+  }
+
+  #recepcion .castle-sparkles {
+    opacity: 0.65 !important;
+  }
+
+  #recepcion .castle-particles,
+  #recepcion .reception-stars,
+  #recepcion .castle-gate-ignition,
+  #recepcion .reception-button-sparkles {
+    display: none !important;
+  }
+}
+
+/* FIN DE LAS ANIMACIONES DE LA SECCIÓN 07 */
+
+/* =========================================
+   SWEET SIXTEEN ALEXANDRA
+   SECCIÓN 08 - ANIMACIONES DE MUSEO
+   ENTRE PINCELADAS Y SUEÑOS
+========================================= */
+
+/* REVELACIÓN ELEGANTE */
+
+@keyframes galleryElegantReveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+    filter: blur(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* APARICIÓN DEL ARCO DECORATIVO */
+
+@keyframes galleryArchReveal {
+  from {
+    opacity: 0;
+    clip-path: inset(0 50% 0 50%);
+  }
+
+  to {
+    opacity: 1;
+    clip-path: inset(0);
+  }
+}
+
+/* TRAZADO DE LÍNEAS */
+
+@keyframes galleryLineDraw {
+  from {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+/* RESPLANDOR DORADO DE LOS TEXTOS */
+
+@keyframes galleryScriptGlow {
+  0%,
+  100% {
+    text-shadow: 0 0 8px #e9c77d22;
+  }
+
+  50% {
+    text-shadow: 0 0 16px #e9c77d55;
+  }
+}
+
+/* ESTRELLAS AMBIENTALES */
+
+@keyframes galleryStarTwinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+    scale: 0.75;
+  }
+
+  50% {
+    opacity: 0.85;
+    scale: 1.1;
+  }
+}
+
+/* =========================================
+   DECORACIÓN OVALADA Y FLORERO
+========================================= */
+
+@keyframes galleryOvalReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+    filter: brightness(0.65);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+    filter: brightness(1);
+  }
+}
+
+@keyframes galleryDecorativeHalo {
+  0%,
+  100% {
+    opacity: 0.45;
+    scale: 0.97;
+  }
+
+  50% {
+    opacity: 0.85;
+    scale: 1.04;
+  }
+}
+
+/* =========================================
+   ENCENDIDO DE LA LÁMPARA
+========================================= */
+
+@keyframes galleryLampIgnition {
+  0% {
+    opacity: 0.08;
+  }
+
+  20% {
+    opacity: 0.35;
+  }
+
+  35% {
+    opacity: 0.25;
+  }
+
+  65% {
+    opacity: var(--gallery-spotlight-intensity);
+  }
+
+  100% {
+    opacity: var(--gallery-spotlight-intensity);
+  }
+}
+
+/* ILUMINACIÓN PERMANENTE DEL CUADRO */
+
+@keyframes galleryLampBreathing {
+  0%,
+  100% {
+    opacity: calc(var(--gallery-spotlight-intensity) * 0.85);
+  }
+
+  50% {
+    opacity: var(--gallery-spotlight-intensity);
+  }
+}
+
+/* REFLEJO DE LA LÁMPARA DORADA */
+
+@keyframes galleryLampMetalGlow {
+  0%,
+  100% {
+    box-shadow:
+      0 4px 6px #0006,
+      0 3px 9px #fff0bd44;
+  }
+
+  50% {
+    box-shadow:
+      0 4px 6px #0006,
+      0 3px 17px #fff0bd88;
+  }
+}
+
+/* =========================================
+   DESPERTAR DE LA PINTURA
+========================================= */
+
+@keyframes galleryPaintingAwakening {
+  0% {
+    opacity: 0.7;
+
+    filter: brightness(0.42) drop-shadow(0 12px 8px #0007);
+  }
+
+  65% {
+    opacity: 1;
+
+    filter: brightness(1.1) drop-shadow(0 12px 8px #0007);
+  }
+
+  100% {
+    opacity: 1;
+
+    filter: brightness(var(--gallery-art-brightness))
+      drop-shadow(0 12px 8px #0007) drop-shadow(0 4px 4px #0005);
+  }
+}
+
+/* REFLEJO SOBRE LOS MARCOS ORIGINALES */
+
+@keyframes galleryFrameReflection {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+
+  50% {
+    opacity: 0.65;
+  }
+}
+
+/* =========================================
+   PLACAS DE EXPOSICIÓN
+========================================= */
+
+@keyframes galleryPlaqueReveal {
+  from {
+    opacity: 0;
+    transform: translateY(9px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes galleryPlaqueBorder {
+  from {
+    opacity: 0;
+    clip-path: inset(0 50% 0 50%);
+  }
+
+  to {
+    opacity: 1;
+    clip-path: inset(0);
+  }
+}
+
+/* =========================================
+   DESTELLOS AL CAMBIAR DE PINTURA
+========================================= */
+
+@keyframes galleryTransitionSpark {
+  0% {
+    opacity: 0;
+
+    transform: translate(-50%, -50%) scale(0.3);
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+
+    transform: translate(
+        var(--gallery-spark-x, 0px),
+        var(--gallery-spark-y, -40px)
+      )
+      rotate(var(--gallery-spark-rotation, 45deg)) scale(0.2);
+  }
+}
+
+/* ILUMINACIÓN DE LOS BOTONES */
+
+@keyframes galleryNavigationGlow {
+  0%,
+  100% {
+    box-shadow: 0 4px 12px #0005;
+    filter: brightness(1);
+  }
+
+  35% {
+    box-shadow:
+      0 0 15px #fff0bd88,
+      0 0 25px #e9c77d44;
+
+    filter: brightness(1.4);
+  }
+}
+
+/* =========================================
+   ESTADO INICIAL DE LA GALERÍA
+========================================= */
+
+#galeria.gallery-ready .gallery-reveal:not(.gallery-visible) {
+  opacity: 0;
+}
+
+/* =========================================
+   APARICIÓN DEL ENCABEZADO
+========================================= */
+
+#galeria .gallery-visible {
+  animation: galleryElegantReveal 1.4s ease both;
+}
+
+#galeria .gallery-header.gallery-visible {
+  animation: none;
+  opacity: 1;
+}
+
+#galeria .gallery-header.gallery-visible::before {
+  animation: galleryArchReveal 1.8s ease both;
+}
+
+#galeria .gallery-header.gallery-visible::after {
+  animation: galleryArchReveal 1.8s ease 0.25s both;
+}
+
+#galeria .gallery-visible .gallery-eyebrow {
+  animation: galleryElegantReveal 1.2s ease 0.15s both;
+}
+
+#galeria .gallery-visible .gallery-title {
+  animation: galleryElegantReveal 1.5s ease 0.35s both;
+}
+
+#galeria .gallery-visible .gallery-title > span {
+  animation:
+    galleryElegantReveal 1.7s ease 0.55s both,
+    galleryScriptGlow 8s ease-in-out 2.3s infinite;
+}
+
+#galeria .gallery-visible .gallery-divider > span {
+  animation: galleryLineDraw 1.5s ease 0.65s both;
+}
+
+#galeria .gallery-visible .gallery-divider i {
+  animation: galleryStarTwinkle 6s ease-in-out infinite;
+}
+
+#galeria .gallery-visible .gallery-description {
+  animation: galleryElegantReveal 1.4s ease 0.85s both;
+}
+
+/* =========================================
+   ESTRELLAS DEL MUSEO
+========================================= */
+
+#galeria .gallery-star {
+  animation: galleryStarTwinkle var(--gallery-star-duration, 8s) ease-in-out
+    infinite;
+}
+
+/* =========================================
+   CUADRO OVALADO
+========================================= */
+
+#galeria .gallery-oval-art.gallery-visible {
+  animation: galleryOvalReveal 1.9s ease both;
+}
+
+#galeria .gallery-oval-art::before {
+  animation: galleryDecorativeHalo 9s ease-in-out infinite;
+}
+
+/* =========================================
+   ESTADO DE LAS OBRAS INACTIVAS
+========================================= */
+
+#galeria.gallery-ready .gallery-slide:not(.is-active) .gallery-spotlight {
+  opacity: 0;
+}
+
+#galeria.gallery-ready .gallery-slide:not(.is-active) .gallery-artwork img {
+  filter: brightness(0.55) drop-shadow(0 8px 8px #0005);
+}
+
+/* =========================================
+   ENCENDIDO DE LA OBRA SELECCIONADA
+
+   La clase is-illuminated se activa
+   desde main.js.
+========================================= */
+
+#galeria .gallery-slide.is-active.is-illuminated .gallery-spotlight {
+  animation:
+    galleryLampIgnition 1.6s ease both,
+    galleryLampBreathing 9s ease-in-out 1.6s infinite;
+}
+
+#galeria .gallery-slide.is-active.is-illuminated .gallery-art-stage::after {
+  animation: galleryLampMetalGlow 7s ease-in-out infinite;
+}
+
+#galeria .gallery-slide.is-active.is-illuminated .gallery-art-stage::before {
+  animation: galleryDecorativeHalo 8s ease-in-out infinite;
+}
+
+#galeria .gallery-slide.is-active.is-illuminated .gallery-artwork img {
+  animation: galleryPaintingAwakening 1.8s ease 0.15s both;
+}
+
+#galeria .gallery-slide.is-active.is-illuminated .gallery-artwork::after {
+  animation: galleryFrameReflection 8s ease-in-out infinite;
+}
+
+/* =========================================
+   APARICIÓN DE LA PLACA
+========================================= */
+
+#galeria .gallery-slide.is-illuminated .gallery-plaque {
+  animation: galleryPlaqueReveal 1.1s ease 0.2s both;
+}
+
+#galeria .gallery-slide.is-illuminated .gallery-plaque::before {
+  animation: galleryPlaqueBorder 1.3s ease 0.4s both;
+}
+
+#galeria .gallery-slide.is-illuminated .gallery-plaque::after {
+  animation: galleryPlaqueReveal 1.1s ease 0.6s both;
+}
+
+#galeria .gallery-slide.is-illuminated .gallery-work-number {
+  animation: galleryElegantReveal 0.9s ease 0.35s both;
+}
+
+#galeria .gallery-slide.is-illuminated .gallery-work-title {
+  animation: galleryElegantReveal 1.1s ease 0.45s both;
+}
+
+#galeria .gallery-slide.is-illuminated .gallery-work-author {
+  animation: galleryElegantReveal 1s ease 0.6s both;
+}
+
+#galeria .gallery-slide.is-illuminated .gallery-work-message {
+  animation: galleryElegantReveal 1.1s ease 0.75s both;
+}
+
+/* =========================================
+   TRANSICIÓN ENTRE OBRAS
+========================================= */
+
+#galeria .gallery-slide:not(.is-illuminated) .gallery-spotlight {
+  transition: opacity 0.25s ease;
+}
+
+#galeria .gallery-transition-spark {
+  animation: galleryTransitionSpark var(--gallery-spark-duration, 900ms)
+    ease-out both;
+}
+
+/* FLECHAS */
+
+#galeria .gallery-nav.is-pressed {
+  animation: galleryNavigationGlow 0.65s ease both;
+}
+
+/* INDICADORES */
+
+#galeria .gallery-indicators.gallery-visible {
+  animation: galleryElegantReveal 1.2s ease both;
+}
+
+/* =========================================
+   FIRMA Y CIERRE ARTÍSTICO
+========================================= */
+
+#galeria .gallery-footer.gallery-visible {
+  animation: none;
+  opacity: 1;
+}
+
+#galeria .gallery-visible .gallery-closing-text {
+  animation: galleryElegantReveal 1.5s ease 0.3s both;
+}
+
+#galeria .gallery-visible .gallery-signature {
+  animation:
+    galleryElegantReveal 1.7s ease 0.65s both,
+    galleryScriptGlow 8s ease-in-out 2.4s infinite;
+}
+
+#galeria .gallery-visible .gallery-signature::after {
+  animation: galleryLineDraw 1.4s ease 0.9s both;
+}
+
+/* =========================================
+   OPTIMIZACIÓN FUERA DE PANTALLA
+========================================= */
+
+#galeria:not(.gallery-in-view)
+  :is(
+    .gallery-star,
+    .gallery-spotlight,
+    .gallery-artwork img,
+    .gallery-divider i,
+    .gallery-title > span,
+    .gallery-signature
+  ) {
+  animation-play-state: paused;
+}
+
+#galeria:not(.gallery-in-view) .gallery-art-stage::before,
+#galeria:not(.gallery-in-view) .gallery-art-stage::after,
+#galeria:not(.gallery-in-view) .gallery-artwork::after,
+#galeria:not(.gallery-in-view) .gallery-oval-art::before {
+  animation-play-state: paused;
+}
+
+/* =========================================
+   OPTIMIZACIÓN MÓVIL
+========================================= */
+
+@media (max-width: 600px) {
+  #galeria .gallery-star {
+    text-shadow: 0 0 3px #ffffff66;
+  }
+
+  #galeria .gallery-slide.is-illuminated .gallery-artwork img {
+    animation-duration: 1.5s;
+  }
+
+  #galeria .gallery-slide.is-illuminated .gallery-spotlight {
+    animation:
+      galleryLampIgnition 1.4s ease both,
+      galleryLampBreathing 12s ease-in-out 1.4s infinite;
+  }
+
+  #galeria .gallery-visible .gallery-divider i {
+    animation-duration: 8s;
+  }
+}
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  #galeria *,
+  #galeria *::before,
+  #galeria *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  #galeria .gallery-reveal {
+    opacity: 1 !important;
+  }
+
+  #galeria .gallery-slide.is-active .gallery-artwork img {
+    opacity: 1 !important;
+
+    filter: brightness(var(--gallery-art-brightness))
+      drop-shadow(0 8px 8px #0005) !important;
+  }
+
+  #galeria .gallery-slide.is-active .gallery-spotlight {
+    opacity: var(--gallery-spotlight-intensity) !important;
+  }
+
+  #galeria .gallery-stars,
+  #galeria .gallery-transition-spark {
+    display: none !important;
+  }
+}
+
+/* =========================================
+   FIN DE LAS ANIMACIONES DE LA SECCIÓN 08
+========================================= */
+
+/* =========================================
+   MUSEO - ILUMINACIÓN CINEMATOGRÁFICA
+========================================= */
+
+@keyframes museumSpotlightIgnition {
+  0% {
+    opacity: 0;
+    filter: brightness(0.4);
+  }
+
+  35% {
+    opacity: 0.25;
+    filter: brightness(0.75);
+  }
+
+  75% {
+    opacity: var(--gallery-spotlight-intensity);
+    filter: brightness(1.1);
+  }
+
+  100% {
+    opacity: var(--gallery-spotlight-intensity);
+    filter: brightness(1);
+  }
+}
+
+/* REVELACIÓN REALISTA DE LA PINTURA */
+
+@keyframes museumPaintingReveal {
+  from {
+    filter: brightness(0.4) saturate(0.85) drop-shadow(5px 15px 8px #0009);
+  }
+
+  to {
+    filter: brightness(var(--gallery-art-brightness)) saturate(1)
+      drop-shadow(5px 15px 8px #0009) drop-shadow(0 3px 3px #0007);
+  }
+}
+
+/* ENCENDIDO DE LA LÁMPARA DE LATÓN */
+
+@keyframes museumLampReveal {
+  from {
+    filter: brightness(0.5);
+    box-shadow: 0 3px 5px #0008;
+  }
+
+  to {
+    filter: brightness(1);
+    box-shadow:
+      0 -9px 0 -6px #b59558,
+      0 5px 8px #0008,
+      0 5px 15px #fff0bd88;
+  }
+}
+
+/* ILUMINACIÓN DE LA PARED */
+
+@keyframes museumWallIllumination {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: var(--gallery-spotlight-intensity);
+  }
+}
+
+/* APARICIÓN DE LA ARQUITECTURA */
+
+@keyframes museumArchitectureReveal {
+  from {
+    opacity: 0.3;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+#galeria.gallery-awakened .museum-architecture {
+  animation: museumArchitectureReveal 2s ease both;
+}
+
+/* ESTADO DE REPOSO */
+
+#galeria.gallery-ready .gallery-slide:not(.is-illuminated) .gallery-spotlight {
+  opacity: 0;
+}
+
+#galeria.gallery-ready
+  .gallery-slide:not(.is-illuminated)
+  .gallery-art-stage::before {
+  opacity: 0.15;
+}
+
+#galeria.gallery-ready
+  .gallery-slide:not(.is-illuminated)
+  .gallery-artwork
+  img {
+  filter: brightness(0.45) drop-shadow(5px 15px 8px #0009);
+}
+
+/* ENCENDIDO DE LA SALA ACTIVA */
+
+#galeria .gallery-slide.is-active.is-illuminated .gallery-spotlight {
+  animation: museumSpotlightIgnition 1.6s ease both;
+}
+
+#galeria .gallery-slide.is-active.is-illuminated .gallery-art-stage::after {
+  animation: museumLampReveal 1.4s ease both;
+}
+
+#galeria .gallery-slide.is-active.is-illuminated .gallery-art-stage::before {
+  animation: museumWallIllumination 1.8s ease both;
+}
+
+#galeria .gallery-slide.is-active.is-illuminated .gallery-artwork img {
+  animation: museumPaintingReveal 1.8s ease 0.15s both;
+}
+
+/* REFLEJO FIJO SOBRE LA PINTURA */
+
+#galeria .gallery-slide.is-active.is-illuminated .gallery-artwork::after {
+  animation: none;
+  opacity: 0.4;
+}
+
+/* APARICIÓN DEL CORDÓN DE EXPOSICIÓN */
+
+#galeria.gallery-awakened .museum-barrier {
+  animation: galleryElegantReveal 1.6s ease both;
+}
+
+/* PAUSAR ANIMACIONES FUERA DE PANTALLA */
+
+#galeria:not(.gallery-in-view)
+  :is(
+    .museum-architecture,
+    .museum-barrier,
+    .gallery-spotlight,
+    .gallery-artwork img
+  ) {
+  animation-play-state: paused;
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+  #galeria *,
+  #galeria *::before,
+  #galeria *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  #galeria .gallery-slide.is-active .gallery-spotlight {
+    opacity: var(--gallery-spotlight-intensity) !important;
+  }
+
+  #galeria .gallery-slide.is-active .gallery-artwork img {
+    filter: brightness(var(--gallery-art-brightness))
+      drop-shadow(5px 15px 8px #0009) !important;
+  }
+}
+
+/* FIN DE LA ILUMINACIÓN DEL MUSEO */
+
+/* =========================================
+   SWEET SIXTEEN ALEXANDRA
+
+   SECCIÓN 09 - ANIMACIONES
+   LA ELEGANCIA DE UNA NOCHE ESTRELLADA
+========================================= */
+
+/* =========================================
+   REVELACIÓN ELEGANTE DE LOS TEXTOS
+========================================= */
+
+@keyframes dressElegantReveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+    filter: blur(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* TRAZADO DE LÍNEAS DECORATIVAS */
+
+@keyframes dressLineDraw {
+  from {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+/* APARICIÓN DE MARCOS Y ORNAMENTOS */
+
+@keyframes dressOrnamentReveal {
+  from {
+    opacity: 0;
+    clip-path: inset(0 50% 0 50%);
+  }
+
+  to {
+    opacity: 1;
+    clip-path: inset(0);
+  }
+}
+
+/* RESPLANDOR DORADO DE LOS TEXTOS */
+
+@keyframes dressTitleGlow {
+  0%,
+  100% {
+    text-shadow:
+      0 0 8px #e9c77d22,
+      0 3px 7px #0004;
+  }
+
+  50% {
+    text-shadow:
+      0 0 18px #e9c77d55,
+      0 3px 7px #0004;
+  }
+}
+
+/* =========================================
+   LUCES AMBIENTALES
+========================================= */
+
+@keyframes dressStarTwinkle {
+  0%,
+  100% {
+    opacity: 0.12;
+    scale: 0.7;
+  }
+
+  50% {
+    opacity: 0.85;
+    scale: 1.15;
+  }
+}
+
+/* LUCES DESENFOCADAS FLOTANTES */
+
+@keyframes dressBokehFloat {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: translate(0, 0);
+  }
+
+  50% {
+    opacity: 0.7;
+
+    transform: translate(
+      var(--dress-bokeh-x, 8px),
+      var(--dress-bokeh-y, -16px)
+    );
+  }
+}
+
+/* ILUMINACIÓN AMBIENTAL DEL FONDO */
+
+@keyframes dressAmbientGlow {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+
+  50% {
+    opacity: 0.9;
+  }
+}
+
+/* =========================================
+   ENCENDIDO DE LOS REFLECTORES
+========================================= */
+
+@keyframes dressSpotlightIgnition {
+  0% {
+    opacity: 0;
+    filter: brightness(0.5);
+  }
+
+  40% {
+    opacity: 0.35;
+    filter: brightness(0.8);
+  }
+
+  75% {
+    opacity: var(--dress-light-intensity);
+    filter: brightness(1.1);
+  }
+
+  100% {
+    opacity: var(--dress-light-intensity);
+    filter: brightness(1);
+  }
+}
+
+/* ENCENDIDO DE LAS LÁMPARAS DORADAS */
+
+@keyframes dressLampIgnition {
+  from {
+    opacity: 0.3;
+    filter: brightness(0.4);
+
+    box-shadow: 0 3px 5px #0006;
+  }
+
+  to {
+    opacity: 1;
+    filter: brightness(1);
+
+    box-shadow:
+      0 4px 12px #fff0bd88,
+      0 8px 25px #e9c77d44;
+  }
+}
+
+/* =========================================
+   REVELACIÓN DE LOS ATUENDOS
+========================================= */
+
+@keyframes dressOutfitReveal {
+  from {
+    opacity: 0.65;
+
+    filter: brightness(0.3) drop-shadow(0 8px 7px #0006);
+  }
+
+  to {
+    opacity: 1;
+
+    filter: brightness(var(--outfit-brightness, 1.08))
+      drop-shadow(0 8px 7px #0006);
+  }
+}
+
+/* APARICIÓN DE LAS PLATAFORMAS */
+
+@keyframes dressPlatformReveal {
+  from {
+    opacity: 0.25;
+    filter: brightness(0.45);
+  }
+
+  to {
+    opacity: 1;
+    filter: brightness(1);
+  }
+}
+
+/* APARICIÓN DE LOS ARCOS */
+
+@keyframes dressArchReveal {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* =========================================
+   MUESTRA DE TELA AZUL
+========================================= */
+
+@keyframes dressFabricReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* REFLEJO DE SEDA */
+
+@keyframes dressFabricReflection {
+  0%,
+  45% {
+    transform: translateX(-140%);
+  }
+
+  80%,
+  100% {
+    transform: translateX(140%);
+  }
+}
+
+/* RESPLANDOR AZUL PERMANENTE */
+
+@keyframes dressBlueHalo {
+  0%,
+  100% {
+    box-shadow:
+      0 0 18px #527eaf55,
+      0 0 30px #416da122,
+      inset 0 0 12px #0006;
+  }
+
+  50% {
+    box-shadow:
+      0 0 24px #729ac577,
+      0 0 42px #416da144,
+      inset 0 0 12px #0006;
+  }
+}
+
+/* =========================================
+   ESTADO INICIAL
+
+   Solo se ocultan elementos cuando
+   JavaScript está funcionando.
+========================================= */
+
+#dresscode.dresscode-ready .dresscode-reveal:not(.dresscode-visible) {
+  opacity: 0;
+}
+
+/* REFLECTORES APAGADOS */
+
+#dresscode.dresscode-ready:not(.dresscode-awakened)
+  .dresscode-image-wrap::before {
+  opacity: 0;
+}
+
+/* LÁMPARAS APAGADAS */
+
+#dresscode.dresscode-ready:not(.dresscode-awakened) .dresscode-outfit::after {
+  opacity: 0.25;
+  filter: brightness(0.4);
+}
+
+/* ATUENDOS CON ILUMINACIÓN BAJA */
+
+#dresscode.dresscode-ready:not(.dresscode-awakened) .dresscode-image {
+  opacity: 0.65;
+
+  filter: brightness(0.3) drop-shadow(0 8px 7px #0006);
+}
+
+/* =========================================
+   AMBIENTACIÓN CONTINUA
+========================================= */
+
+#dresscode .dresscode-background::before {
+  animation: dressAmbientGlow 12s ease-in-out infinite;
+}
+
+#dresscode .dresscode-light {
+  animation: dressStarTwinkle var(--dress-light-duration, 8s) ease-in-out
+    infinite;
+}
+
+#dresscode .dresscode-bokeh {
+  animation: dressBokehFloat var(--dress-bokeh-duration, 10s) ease-in-out
+    infinite;
+}
+
+/* =========================================
+   APARICIÓN DEL ENCABEZADO
+========================================= */
+
+#dresscode .dresscode-visible {
+  animation: dressElegantReveal 1.4s ease both;
+}
+
+#dresscode .dresscode-header.dresscode-visible {
+  animation: none;
+  opacity: 1;
+}
+
+#dresscode .dresscode-header.dresscode-visible::before {
+  animation: dressOrnamentReveal 1.6s ease both;
+}
+
+#dresscode .dresscode-visible .dresscode-eyebrow {
+  animation: dressElegantReveal 1.2s ease 0.15s both;
+}
+
+#dresscode .dresscode-visible .dresscode-title {
+  animation: dressElegantReveal 1.5s ease 0.35s both;
+}
+
+#dresscode .dresscode-visible .dresscode-title > span {
+  animation:
+    dressElegantReveal 1.7s ease 0.55s both,
+    dressTitleGlow 9s ease-in-out 2.3s infinite;
+}
+
+#dresscode .dresscode-visible .dresscode-divider > span {
+  animation: dressLineDraw 1.4s ease 0.65s both;
+}
+
+#dresscode .dresscode-visible .dresscode-divider i {
+  animation: dressStarTwinkle 7s ease-in-out infinite;
+}
+
+#dresscode .dresscode-visible .dresscode-description {
+  animation: dressElegantReveal 1.5s ease 0.85s both;
+}
+
+/* =========================================
+   APARICIÓN DEL ESCENARIO CENTRAL
+========================================= */
+
+#dresscode .dresscode-card.dresscode-visible {
+  animation: none;
+  opacity: 1;
+}
+
+#dresscode .dresscode-card.dresscode-visible::before {
+  animation: dressOrnamentReveal 1.6s ease both;
+}
+
+#dresscode .dresscode-visible .dresscode-formal-label {
+  animation: dressElegantReveal 1.4s ease 0.2s both;
+}
+
+/* =========================================
+   CONFIGURACIÓN INDIVIDUAL
+
+   Primero el vestido.
+   Después el traje.
+========================================= */
+
+#dresscode .outfit-ladies {
+  --outfit-delay: 0.25s;
+  --outfit-brightness: 1.08;
+}
+
+#dresscode .outfit-gents {
+  --outfit-delay: 1.1s;
+  --outfit-brightness: 1.19;
+}
+
+/* =========================================
+   ACTIVACIÓN DE LOS REFLECTORES
+========================================= */
+
+#dresscode.dresscode-awakened .dresscode-image-wrap::before {
+  animation: dressSpotlightIgnition 1.9s ease var(--outfit-delay) both;
+}
+
+#dresscode.dresscode-awakened .dresscode-outfit::after {
+  animation: dressLampIgnition 1.4s ease var(--outfit-delay) both;
+}
+
+/* ILUMINACIÓN DE LOS ATUENDOS */
+
+#dresscode.dresscode-awakened .dresscode-image {
+  animation: dressOutfitReveal 2.1s ease calc(var(--outfit-delay) + 0.25s) both;
+}
+
+/* ILUMINACIÓN DE LAS PLATAFORMAS */
+
+#dresscode.dresscode-awakened .dresscode-image-wrap::after {
+  animation: dressPlatformReveal 1.5s ease calc(var(--outfit-delay) + 0.4s) both;
+}
+
+/* APARICIÓN DE LOS ARCOS */
+
+#dresscode.dresscode-awakened .dresscode-outfit::before {
+  animation: dressArchReveal 1.8s ease var(--outfit-delay) both;
+}
+
+/* =========================================
+   INFORMACIÓN DE LOS ATUENDOS
+========================================= */
+
+#dresscode.dresscode-awakened .dresscode-info {
+  animation: dressElegantReveal 1.3s ease calc(var(--outfit-delay) + 0.85s) both;
+}
+
+#dresscode.dresscode-awakened .dresscode-info::before {
+  animation: dressLineDraw 1.3s ease calc(var(--outfit-delay) + 0.9s) both;
+}
+
+/* =========================================
+   COLOR RESERVADO
+
+   Activación individual al llegar al bloque.
+========================================= */
+
+#dresscode .dresscode-reserved-color.is-revealed {
+  animation: dressElegantReveal 1.4s ease both;
+}
+
+#dresscode .dresscode-reserved-color.is-revealed::after {
+  animation: dressOrnamentReveal 1.6s ease 0.3s both;
+}
+
+#dresscode .is-revealed .reserved-title {
+  animation: dressElegantReveal 1.3s ease 0.2s both;
+}
+
+/* APARICIÓN DE LA MUESTRA AZUL */
+
+#dresscode .is-revealed .reserved-color-badge {
+  animation:
+    dressFabricReveal 1.5s ease 0.45s both,
+    dressBlueHalo 8s ease-in-out 2s infinite;
+}
+
+/* REFLEJO SOBRE LA SEDA */
+
+#dresscode .reserved-color-badge::before {
+  animation: dressFabricReflection 7s ease-in-out infinite;
+}
+
+#dresscode .is-revealed .reserved-color-name {
+  animation: dressElegantReveal 1.2s ease 0.7s both;
+}
+
+#dresscode .is-revealed .reserved-note {
+  animation: dressElegantReveal 1.4s ease 0.9s both;
+}
+
+/* =========================================
+   CIERRE Y FIRMA DE ALEXANDRA
+========================================= */
+
+#dresscode .dresscode-closing.is-revealed::before {
+  animation: dressStarTwinkle 7s ease-in-out infinite;
+}
+
+#dresscode .dresscode-closing.is-revealed > p:first-child {
+  animation: dressElegantReveal 1.5s ease 0.2s both;
+}
+
+#dresscode .dresscode-closing.is-revealed .dresscode-signature {
+  animation:
+    dressElegantReveal 1.7s ease 0.6s both,
+    dressTitleGlow 9s ease-in-out 2.3s infinite;
+}
+
+#dresscode .dresscode-closing.is-revealed .dresscode-signature::after {
+  animation: dressLineDraw 1.5s ease 0.9s both;
+}
+
+/* =========================================
+   REVELACIONES INDIVIDUALES
+
+   El aviso y la firma esperan hasta
+   entrar en la pantalla del invitado.
+========================================= */
+
+#dresscode.dresscode-ready .dresscode-reserved-color:not(.is-revealed),
+#dresscode.dresscode-ready .dresscode-closing:not(.is-revealed) {
+  opacity: 0;
+}
+
+/* =========================================
+   OPTIMIZACIÓN FUERA DE PANTALLA
+========================================= */
+
+#dresscode:not(.dresscode-in-view)
+  :is(
+    .dresscode-light,
+    .dresscode-bokeh,
+    .dresscode-title > span,
+    .dresscode-divider i,
+    .reserved-color-badge,
+    .dresscode-signature
+  ) {
+  animation-play-state: paused;
+}
+
+#dresscode:not(.dresscode-in-view) .dresscode-background::before,
+#dresscode:not(.dresscode-in-view) .reserved-color-badge::before,
+#dresscode:not(.dresscode-in-view) .dresscode-closing::before {
+  animation-play-state: paused;
+}
+
+/* =========================================
+   OPTIMIZACIÓN PARA CELULARES
+========================================= */
+
+@media (max-width: 600px) {
+  #dresscode .dresscode-light {
+    text-shadow:
+      0 0 4px #fff8ea,
+      0 0 7px #e9c77d55;
+  }
+
+  #dresscode .dresscode-bokeh {
+    filter: blur(2px);
+  }
+
+  #dresscode .outfit-ladies {
+    --outfit-delay: 0.15s;
+  }
+
+  #dresscode .outfit-gents {
+    --outfit-delay: 0.8s;
+  }
+
+  #dresscode.dresscode-awakened .dresscode-image {
+    animation-duration: 1.8s;
+  }
+}
+
+/* =========================================
+   ACCESIBILIDAD
+
+   Preferencia de movimiento reducido.
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  #dresscode *,
+  #dresscode *::before,
+  #dresscode *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  #dresscode .dresscode-reveal,
+  #dresscode .dresscode-reserved-color,
+  #dresscode .dresscode-closing {
+    opacity: 1 !important;
+  }
+
+  #dresscode .dresscode-image {
+    opacity: 1 !important;
+
+    filter: brightness(var(--outfit-brightness, 1.08))
+      drop-shadow(0 8px 7px #0006) !important;
+  }
+
+  #dresscode .dresscode-image-wrap::before {
+    opacity: var(--dress-light-intensity) !important;
+  }
+
+  #dresscode .dresscode-outfit::after {
+    opacity: 1 !important;
+    filter: brightness(1) !important;
+  }
+
+  #dresscode .dresscode-lights {
+    display: none !important;
+  }
+}
+
+/* =========================================
+   FIN DE LAS ANIMACIONES DE LA SECCIÓN 09
+========================================= */
+
+/* =========================================
+   SWEET SIXTEEN ALEXANDRA
+
+   SECCIÓN 10 - ANIMACIONES
+   UNA CARTA PARA TI
+========================================= */
+
+/* =========================================
+   REVELACIÓN ELEGANTE
+========================================= */
+
+@keyframes rsvpElegantReveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+    filter: blur(3px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* TRAZADO DE ORNAMENTOS */
+
+@keyframes rsvpLineDraw {
+  from {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+/* RESPLANDOR DEL TÍTULO */
+
+@keyframes rsvpTitleGlow {
+  0%,
+  100% {
+    text-shadow:
+      0 0 10px #ffffff33,
+      0 0 18px #e9c77d22;
+  }
+
+  50% {
+    text-shadow:
+      0 0 18px #ffffff66,
+      0 0 30px #e9c77d44;
+  }
+}
+
+/* =========================================
+   AMBIENTACIÓN LUMINOSA
+========================================= */
+
+@keyframes rsvpParticleTwinkle {
+  0%,
+  100% {
+    opacity: 0.12;
+    scale: 0.7;
+  }
+
+  50% {
+    opacity: 0.9;
+    scale: 1.2;
+  }
+}
+
+/* LUCES AMARILLAS DESENFOCADAS */
+
+@keyframes rsvpBokehFloat {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: translate(0, 0);
+  }
+
+  50% {
+    opacity: 0.7;
+
+    transform: translate(var(--rsvp-bokeh-x, 10px), var(--rsvp-bokeh-y, -15px));
+  }
+}
+
+/* ILUMINACIÓN AMBIENTAL */
+
+@keyframes rsvpAmbientGlow {
+  0%,
+  100% {
+    opacity: calc(var(--rsvp-ambient-intensity) * 0.65);
+  }
+
+  50% {
+    opacity: var(--rsvp-ambient-intensity);
+  }
+}
+
+/* =========================================
+   APARICIÓN DEL SOBRE
+========================================= */
+
+@keyframes rsvpEnvelopeReveal {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+    filter: brightness(0.75);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: brightness(1);
+  }
+}
+
+/* HALO POSTERIOR DEL SOBRE */
+
+@keyframes rsvpEnvelopeAura {
+  0%,
+  100% {
+    opacity: 0.45;
+    scale: 0.97;
+  }
+
+  50% {
+    opacity: 0.95;
+    scale: 1.05;
+  }
+}
+
+/* =========================================
+   SELLO DE CERA DORADO
+========================================= */
+
+@keyframes rsvpSealHalo {
+  0%,
+  100% {
+    opacity: 0.4;
+    scale: 0.95;
+  }
+
+  50% {
+    opacity: 1;
+    scale: 1.1;
+  }
+}
+
+/* BRILLO SOBRE LA IMAGEN ORIGINAL */
+
+@keyframes rsvpSealMetalGlow {
+  0%,
+  100% {
+    filter: brightness(1) drop-shadow(0 4px 4px #0008)
+      drop-shadow(0 0 5px #e9c77d33);
+  }
+
+  50% {
+    filter: brightness(1.12) drop-shadow(0 4px 4px #0008)
+      drop-shadow(0 0 14px #e9c77d88);
+  }
+}
+
+/* REFLEJO DEL SELLO */
+
+@keyframes rsvpSealReflection {
+  0%,
+  100% {
+    opacity: 0.12;
+  }
+
+  45% {
+    opacity: 0.65;
+  }
+
+  70% {
+    opacity: 0.2;
+  }
+}
+
+/* LIBERACIÓN DEL SELLO AL TOCARLO */
+
+@keyframes rsvpSealRelease {
+  0% {
+    opacity: 1;
+
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  35% {
+    opacity: 1;
+
+    transform: translate(-50%, -50%) scale(1.08);
+
+    filter: brightness(1.4);
+  }
+
+  100% {
+    opacity: 0;
+
+    transform: translate(-50%, -50%) scale(1.35);
+
+    filter: brightness(1.1);
+  }
+}
+
+/* =========================================
+   APERTURA TRIDIMENSIONAL
+   DE LA SOLAPA
+========================================= */
+
+@keyframes rsvpFlapOpening {
+  0% {
+    transform: rotateX(0deg);
+    z-index: 5;
+  }
+
+  49% {
+    transform: rotateX(88deg);
+    z-index: 5;
+  }
+
+  51% {
+    transform: rotateX(92deg);
+    z-index: 1;
+  }
+
+  100% {
+    transform: rotateX(180deg);
+    z-index: 1;
+  }
+}
+
+/* CIERRE TRIDIMENSIONAL */
+
+@keyframes rsvpFlapClosing {
+  0% {
+    transform: rotateX(180deg);
+    z-index: 1;
+  }
+
+  49% {
+    transform: rotateX(92deg);
+    z-index: 1;
+  }
+
+  51% {
+    transform: rotateX(88deg);
+    z-index: 5;
+  }
+
+  100% {
+    transform: rotateX(0deg);
+    z-index: 5;
+  }
+}
+
+/* REGRESO DEL SELLO */
+
+@keyframes rsvpSealReturn {
+  from {
+    opacity: 0;
+
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+/* =========================================
+   ILUMINACIÓN AL ABRIR LA CARTA
+========================================= */
+
+@keyframes rsvpOpeningAura {
+  0% {
+    opacity: 0.3;
+    scale: 0.9;
+  }
+
+  35% {
+    opacity: 1;
+    scale: 1.2;
+  }
+
+  100% {
+    opacity: 0.65;
+    scale: 1;
+  }
+}
+
+/* =========================================
+   DESTELLOS BLANCOS Y DORADOS
+========================================= */
+
+@keyframes rsvpMagicSpark {
+  0% {
+    opacity: 0;
+
+    transform: translate(-50%, -50%) scale(0.3);
+  }
+
+  18% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+
+    transform: translate(var(--rsvp-spark-x, 0px), var(--rsvp-spark-y, -60px))
+      rotate(var(--rsvp-spark-rotation, 90deg)) scale(0.2);
+  }
+}
+
+/* =========================================
+   REFLEJO DEL BOTÓN DE WHATSAPP
+========================================= */
+
+@keyframes rsvpButtonShine {
+  0%,
+  55% {
+    transform: translateX(-150%);
+  }
+
+  85%,
+  100% {
+    transform: translateX(150%);
+  }
+}
+
+/* DESTELLO AL PRESIONAR */
+
+@keyframes rsvpButtonClickGlow {
+  0%,
+  100% {
+    box-shadow:
+      0 5px 10px #0003,
+      inset 0 1px 0 #ffffff22;
+  }
+
+  35% {
+    box-shadow:
+      0 0 18px #e9c77d99,
+      0 0 32px #fff0bd66,
+      inset 0 0 10px #ffffff44;
+  }
+}
+
+/* =========================================
+   INDICADOR DE TOQUE
+========================================= */
+
+@keyframes rsvpTouchPulse {
+  0%,
+  100% {
+    opacity: 0.35;
+    scale: 0.9;
+  }
+
+  50% {
+    opacity: 1;
+    scale: 1.15;
+  }
+}
+
+/* =========================================
+   ESTADOS INICIALES
+
+   Solo se ocultan los elementos cuando
+   JavaScript ha inicializado la sección.
+========================================= */
+
+#confirmacion.rsvp-ready .rsvp-reveal:not(.rsvp-visible) {
+  opacity: 0;
+}
+
+/* =========================================
+   APARICIÓN DE LOS ELEMENTOS
+========================================= */
+
+#confirmacion .rsvp-visible {
+  animation: rsvpElegantReveal 1.4s ease both;
+}
+
+#confirmacion .rsvp-header.rsvp-visible {
+  animation: none;
+  opacity: 1;
+}
+
+#confirmacion .rsvp-visible .rsvp-eyebrow {
+  animation: rsvpElegantReveal 1.2s ease 0.15s both;
+}
+
+#confirmacion .rsvp-visible .rsvp-title {
+  animation:
+    rsvpElegantReveal 1.6s ease 0.35s both,
+    rsvpTitleGlow 9s ease-in-out 2s infinite;
+}
+
+#confirmacion .rsvp-visible .rsvp-divider > span {
+  animation: rsvpLineDraw 1.4s ease 0.55s both;
+}
+
+#confirmacion .rsvp-visible .rsvp-divider i {
+  animation: rsvpParticleTwinkle 7s ease-in-out infinite;
+}
+
+#confirmacion .rsvp-visible .rsvp-introduction {
+  animation: rsvpElegantReveal 1.4s ease 0.75s both;
+}
+
+/* =========================================
+   ANIMACIÓN AMBIENTAL
+========================================= */
+
+#confirmacion .rsvp-particle {
+  animation: rsvpParticleTwinkle var(--rsvp-particle-duration, 8s) ease-in-out
+    infinite;
+}
+
+#confirmacion .rsvp-bokeh {
+  animation: rsvpBokehFloat var(--rsvp-bokeh-duration, 10s) ease-in-out infinite;
+}
+
+#confirmacion .rsvp-ambient-glow {
+  animation: rsvpAmbientGlow 12s ease-in-out infinite;
+}
+
+#confirmacion .rsvp-envelope-aura {
+  animation: rsvpEnvelopeAura 9s ease-in-out infinite;
+}
+
+#confirmacion .rsvp-scene-star {
+  animation: rsvpParticleTwinkle 6s ease-in-out infinite;
+}
+
+#confirmacion .rsvp-scene-star.star-two {
+  animation-delay: -1.5s;
+}
+
+#confirmacion .rsvp-scene-star.star-three {
+  animation-delay: -3s;
+}
+
+#confirmacion .rsvp-scene-star.star-four {
+  animation-delay: -4.5s;
+}
+
+/* =========================================
+   REVELACIÓN INICIAL DEL SOBRE
+========================================= */
+
+#confirmacion .rsvp-scene.rsvp-visible {
+  animation: rsvpEnvelopeReveal 1.6s ease both;
+}
+
+/* =========================================
+   SELLO CERRADO
+========================================= */
+
+#confirmacion:not(.rsvp-seal-released) .rsvp-seal-halo {
+  animation: rsvpSealHalo 4.5s ease-in-out infinite;
+}
+
+#confirmacion:not(.rsvp-seal-released) .rsvp-seal-image {
+  animation: rsvpSealMetalGlow 5s ease-in-out infinite;
+}
+
+#confirmacion:not(.rsvp-seal-released) .rsvp-seal-reflection {
+  animation: rsvpSealReflection 6s ease-in-out infinite;
+}
+
+/* =========================================
+   APERTURA INTERACTIVA
+========================================= */
+
+#confirmacion.rsvp-seal-released .rsvp-seal-button {
+  animation: rsvpSealRelease 0.5s ease both;
+}
+
+#confirmacion.rsvp-flap-open .rsvp-envelope-flap {
+  animation: rsvpFlapOpening 1s ease-in-out both;
+}
+
+#confirmacion.rsvp-opening .rsvp-envelope-aura {
+  animation: rsvpOpeningAura 2s ease-out both;
+}
+
+/* =========================================
+   CIERRE INTERACTIVO
+========================================= */
+
+#confirmacion.rsvp-flap-closing .rsvp-envelope-flap {
+  animation: rsvpFlapClosing 0.9s ease-in-out both;
+}
+
+#confirmacion.rsvp-seal-returning .rsvp-seal-button {
+  animation: rsvpSealReturn 0.55s ease both;
+}
+
+/* =========================================
+   APARICIÓN PROGRESIVA DEL MENSAJE
+========================================= */
+
+#confirmacion.rsvp-reading .rsvp-letter-star {
+  animation: rsvpElegantReveal 0.8s ease both;
+}
+
+#confirmacion.rsvp-reading .rsvp-letter-eyebrow {
+  animation: rsvpElegantReveal 0.9s ease 0.1s both;
+}
+
+#confirmacion.rsvp-reading .rsvp-letter-title {
+  animation: rsvpElegantReveal 1s ease 0.2s both;
+}
+
+#confirmacion.rsvp-reading .rsvp-letter-title > span {
+  animation: rsvpElegantReveal 1.1s ease 0.3s both;
+}
+
+#confirmacion.rsvp-reading .rsvp-letter-divider > span {
+  animation: rsvpLineDraw 1s ease 0.35s both;
+}
+
+#confirmacion.rsvp-reading .rsvp-letter-message {
+  animation: rsvpElegantReveal 1s ease 0.45s both;
+}
+
+#confirmacion.rsvp-reading .rsvp-letter-request {
+  animation: rsvpElegantReveal 1s ease 0.6s both;
+}
+
+#confirmacion.rsvp-reading .rsvp-confirmation-area {
+  animation: rsvpElegantReveal 1s ease 0.75s both;
+}
+
+/* FIRMA DE ALEXANDRA */
+
+#confirmacion.rsvp-reading .rsvp-letter-affection {
+  animation: rsvpElegantReveal 1s ease 0.85s both;
+}
+
+#confirmacion.rsvp-reading .rsvp-letter-signature {
+  animation: rsvpElegantReveal 1.3s ease 1s both;
+}
+
+#confirmacion.rsvp-reading .rsvp-letter-signature::after {
+  animation: rsvpLineDraw 1.3s ease 1.2s both;
+}
+
+/* =========================================
+   BOTÓN DE CONFIRMACIÓN
+========================================= */
+
+#confirmacion.rsvp-opened .rsvp-button-shine {
+  animation: rsvpButtonShine 6s ease-in-out infinite;
+}
+
+#confirmacion .rsvp-confirm-button.is-pressed {
+  animation: rsvpButtonClickGlow 0.75s ease both;
+}
+
+/* =========================================
+   PARTÍCULAS DE APERTURA Y CONFIRMACIÓN
+========================================= */
+
+#confirmacion .rsvp-opening-spark,
+#confirmacion .rsvp-button-spark {
+  animation: rsvpMagicSpark var(--rsvp-spark-duration, 1000ms) ease-out both;
+}
+
+/* =========================================
+   INSTRUCCIÓN DE TOQUE
+========================================= */
+
+#confirmacion:not(.rsvp-seal-released) .rsvp-touch-indicator {
+  animation: rsvpTouchPulse 2.5s ease-in-out infinite;
+}
+
+#confirmacion.rsvp-seal-released .rsvp-touch-indicator {
+  visibility: hidden;
+}
+
+/* =========================================
+   CIERRE ARTÍSTICO
+========================================= */
+
+#confirmacion .rsvp-footer.rsvp-visible {
+  animation: none;
+  opacity: 1;
+}
+
+#confirmacion .rsvp-visible .rsvp-footer-ornament > span {
+  animation: rsvpLineDraw 1.4s ease both;
+}
+
+#confirmacion .rsvp-visible .rsvp-footer-message {
+  animation: rsvpElegantReveal 1.5s ease 0.3s both;
+}
+
+/* =========================================
+   OPTIMIZACIÓN FUERA DE PANTALLA
+
+   Pausa solamente los efectos continuos.
+   Las aperturas y cierres pueden terminar.
+========================================= */
+
+#confirmacion:not(.rsvp-in-view)
+  :is(
+    .rsvp-particle,
+    .rsvp-bokeh,
+    .rsvp-ambient-glow,
+    .rsvp-scene-star,
+    .rsvp-title,
+    .rsvp-divider i,
+    .rsvp-seal-halo,
+    .rsvp-seal-image,
+    .rsvp-seal-reflection,
+    .rsvp-button-shine,
+    .rsvp-touch-indicator
+  ) {
+  animation-play-state: paused;
+}
+
+#confirmacion:not(.rsvp-in-view):not(.rsvp-opening) .rsvp-envelope-aura {
+  animation-play-state: paused;
+}
+
+/* =========================================
+   OPTIMIZACIÓN PARA CELULARES
+========================================= */
+
+@media (max-width: 600px) {
+  #confirmacion .rsvp-particle {
+    text-shadow:
+      0 0 4px #ffffff88,
+      0 0 7px #e9c77d55;
+  }
+
+  #confirmacion .rsvp-bokeh {
+    filter: blur(2px);
+  }
+
+  #confirmacion .rsvp-scene-star {
+    font-size: 16px;
+  }
+
+  #confirmacion .rsvp-seal-halo {
+    filter: blur(5px);
+  }
+}
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  #confirmacion *,
+  #confirmacion *::before,
+  #confirmacion *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  #confirmacion .rsvp-reveal {
+    opacity: 1 !important;
+  }
+
+  #confirmacion .rsvp-particles,
+  #confirmacion .rsvp-opening-particles,
+  #confirmacion .rsvp-button-particles {
+    display: none !important;
+  }
+}
+
+/* =========================================
+   FIN DE LAS ANIMACIONES DE LA SECCIÓN 10
+========================================= */
+
+/* =========================================
+   BOTÓN DORADO - ANIMACIÓN DE CONFIRMACIÓN
+========================================= */
+
+@keyframes rsvpChampagneClick {
+  0%,
+  100% {
+    box-shadow:
+      0 4px 9px #98703b33,
+      inset 0 1px 2px #ffffff88;
+  }
+
+  35% {
+    box-shadow:
+      0 0 12px #ffffff,
+      0 0 24px #e9c77d,
+      0 0 38px #e9c77d66,
+      inset 0 0 10px #ffffff99;
+  }
+
+  70% {
+    box-shadow:
+      0 0 10px #fff0bd88,
+      0 0 20px #e9c77d55;
+  }
+}
+
+#confirmacion .rsvp-confirm-button.is-pressed {
+  animation: rsvpChampagneClick 0.75s ease both;
+}
+
+/* REFLEJO BLANCO SOBRE EL BOTÓN DORADO */
+
+#confirmacion.rsvp-opened .rsvp-button-shine {
+  animation: rsvpButtonShine 6s ease-in-out infinite;
+}
+
+/* =========================================
+   SWEET SIXTEEN ALEXANDRA
+
+   SECCIÓN 11 - ANIMACIONES CINEMATOGRÁFICAS
+   HASTA QUE LAS ESTRELLAS NOS REÚNAN
+========================================= */
+
+/* =========================================
+   01. REVELACIÓN ELEGANTE
+========================================= */
+
+@keyframes farewellElegantReveal {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+    filter: blur(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* TRAZADO DE ORNAMENTOS */
+
+@keyframes farewellLineDraw {
+  from {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+/* =========================================
+   02. DESPERTAR DEL CIELO
+========================================= */
+
+@keyframes farewellSkyAwakening {
+  from {
+    filter: brightness(0.45);
+  }
+
+  to {
+    filter: brightness(var(--farewell-background-brightness));
+  }
+}
+
+/* RESPLANDOR DE LA LUNA */
+
+@keyframes farewellMoonBreathing {
+  0%,
+  100% {
+    opacity: calc(var(--farewell-moon-intensity) * 0.7);
+
+    scale: 0.96;
+  }
+
+  50% {
+    opacity: var(--farewell-moon-intensity);
+    scale: 1.05;
+  }
+}
+
+/* ILUMINACIÓN AMBIENTAL DEL CIELO */
+
+@keyframes farewellAmbientBreathing {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+
+  50% {
+    opacity: 0.95;
+  }
+}
+
+/* =========================================
+   03. ESTRELLAS AMBIENTALES
+========================================= */
+
+@keyframes farewellStarTwinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+    scale: 0.75;
+  }
+
+  50% {
+    opacity: 0.95;
+    scale: 1.2;
+  }
+}
+
+/* =========================================
+   04. ESTRELLAS FUGACES
+========================================= */
+
+@keyframes farewellShootingFlight {
+  0%,
+  65% {
+    opacity: 0;
+
+    transform: translate(0, 0) rotate(var(--shooting-angle, -32deg));
+  }
+
+  67% {
+    opacity: 1;
+  }
+
+  80% {
+    opacity: 0.8;
+  }
+
+  86%,
+  100% {
+    opacity: 0;
+
+    transform: translate(var(--shooting-x, -350px), var(--shooting-y, 220px))
+      rotate(var(--shooting-angle, -32deg));
+  }
+}
+
+/* =========================================
+   05. PÉTALOS FLOTANTES
+========================================= */
+
+@keyframes farewellPetalFall {
+  0% {
+    opacity: 0;
+
+    transform: translate(0, -50px) rotate(0deg);
+  }
+
+  12% {
+    opacity: 0.85;
+  }
+
+  35% {
+    transform: translate(
+        var(--petal-drift, 25px),
+        calc(var(--petal-distance, 600px) * 0.35)
+      )
+      rotate(110deg);
+  }
+
+  65% {
+    transform: translate(
+        calc(var(--petal-drift, 25px) * -1),
+        calc(var(--petal-distance, 600px) * 0.65)
+      )
+      rotate(240deg);
+  }
+
+  85% {
+    opacity: 0.65;
+  }
+
+  100% {
+    opacity: 0;
+
+    transform: translate(var(--petal-drift, 25px), var(--petal-distance, 600px))
+      rotate(360deg);
+  }
+}
+
+/* =========================================
+   06. APARICIÓN DEL NÚMERO XVI
+========================================= */
+
+@keyframes farewellMonogramReveal {
+  0% {
+    opacity: 0;
+    scale: 0.9;
+
+    filter: brightness(0.6) drop-shadow(0 0 0 transparent);
+  }
+
+  55% {
+    opacity: 1;
+    scale: 1.03;
+
+    filter: brightness(1.35) drop-shadow(0 0 22px #e9c77d99);
+  }
+
+  100% {
+    opacity: 1;
+    scale: 1;
+
+    filter: brightness(1) drop-shadow(0 0 10px #e9c77d44);
+  }
+}
+
+/* HALO DORADO DEL MONOGRAMA */
+
+@keyframes farewellMonogramGlow {
+  0%,
+  100% {
+    opacity: 0.4;
+    scale: 0.95;
+  }
+
+  50% {
+    opacity: 1;
+    scale: 1.1;
+  }
+}
+
+/* =========================================
+   07. RESPLANDOR DE LOS TEXTOS
+========================================= */
+
+@keyframes farewellTitleGlow {
+  0%,
+  100% {
+    text-shadow:
+      0 0 10px #e9c77d33,
+      0 3px 8px #0004;
+  }
+
+  50% {
+    text-shadow:
+      0 0 18px #e9c77d66,
+      0 0 30px #e9c77d22,
+      0 3px 8px #0004;
+  }
+}
+
+/* =========================================
+   08. REVELACIÓN DE LA FIRMA
+
+   El progreso será controlado por main.js.
+========================================= */
+
+#despedida.farewell-ready:not(.farewell-signature-started) .farewell-signature,
+#despedida.farewell-signature-writing .farewell-signature {
+  clip-path: inset(0 calc(100% - var(--signature-progress, 0%)) 0 0);
+}
+
+/* FIRMA COMPLETAMENTE VISIBLE */
+
+#despedida.farewell-signature-complete .farewell-signature {
+  clip-path: none;
+}
+
+/* ESTELA INICIALMENTE OCULTA */
+
+#despedida.farewell-ready:not(.farewell-signature-complete)
+  #farewellSignaturePath {
+  stroke-dashoffset: var(--signature-trail-offset, 1);
+}
+
+/* RESPLANDOR FINAL DE LA FIRMA */
+
+@keyframes farewellSignatureGlow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 8px #e9c77d55);
+  }
+
+  50% {
+    filter: drop-shadow(0 0 12px #fff0bd88) drop-shadow(0 0 25px #e9c77d44);
+  }
+}
+
+/* LUZ DETRÁS DE LA FIRMA */
+
+@keyframes farewellSignatureHalo {
+  0% {
+    opacity: 0.3;
+    scale: 0.9;
+  }
+
+  50% {
+    opacity: 1;
+    scale: 1.1;
+  }
+
+  100% {
+    opacity: 0.65;
+    scale: 1;
+  }
+}
+
+/* =========================================
+   09. PARTÍCULAS DE LA FIRMA
+========================================= */
+
+@keyframes farewellSignatureDust {
+  0% {
+    opacity: 0;
+
+    transform: translate(-50%, -50%) scale(0.4);
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+
+    transform: translate(
+        var(--signature-spark-x, 15px),
+        var(--signature-spark-y, -25px)
+      )
+      rotate(var(--signature-spark-rotation, 60deg)) scale(0.2);
+  }
+}
+
+/* =========================================
+   10. MOVIMIENTO DEL CAMPO DE GIRASOLES
+
+   Se mueve la composición completa.
+========================================= */
+
+@keyframes farewellFlowerSway {
+  0%,
+  100% {
+    transform: translateX(-50%) rotate(-0.45deg) scale(1.015);
+  }
+
+  50% {
+    transform: translateX(-50%) rotate(0.45deg) scale(1.015);
+  }
+}
+
+/* RESPLANDOR SOBRE LOS GIRASOLES */
+
+@keyframes farewellFlowerReflection {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+
+  50% {
+    opacity: 0.8;
+  }
+}
+
+/* APARICIÓN DEL PAISAJE */
+
+@keyframes farewellLandscapeReveal {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* =========================================
+   11. LUCIÉRNAGAS ENTRE LAS FLORES
+========================================= */
+
+@keyframes farewellFireflyFlight {
+  0%,
+  100% {
+    opacity: 0.1;
+
+    transform: translate(0, 0) scale(0.75);
+  }
+
+  30% {
+    opacity: 1;
+
+    transform: translate(var(--firefly-x, 20px), var(--firefly-y, -25px))
+      scale(1.1);
+  }
+
+  65% {
+    opacity: 0.55;
+
+    transform: translate(
+        calc(var(--firefly-x, 20px) * -0.6),
+        calc(var(--firefly-y, -25px) * 0.5)
+      )
+      scale(0.9);
+  }
+}
+
+/* =========================================
+   12. ESTRELLA FINAL
+========================================= */
+
+@keyframes farewellFinalStarIgnition {
+  0% {
+    opacity: 0;
+    scale: 0.3;
+  }
+
+  45% {
+    opacity: 1;
+    scale: 1.3;
+
+    text-shadow:
+      0 0 10px #ffffff,
+      0 0 25px #fff0bd,
+      0 0 45px #e9c77d;
+  }
+
+  100% {
+    opacity: 1;
+    scale: 1;
+
+    text-shadow:
+      0 0 8px #ffffff,
+      0 0 18px #e9c77d99;
+  }
+}
+
+/* =========================================
+   13. ESTADOS INICIALES
+
+   Solo se ocultan los elementos cuando
+   JavaScript está funcionando.
+========================================= */
+
+#despedida.farewell-ready .farewell-reveal:not(.farewell-visible) {
+  opacity: 0;
+}
+
+#despedida.farewell-ready:not(.farewell-landscape-ready) .farewell-landscape {
+  opacity: 0;
+}
+
+/* =========================================
+   14. ACTIVACIÓN DEL CIELO
+========================================= */
+
+#despedida.farewell-awakened .farewell-background {
+  animation: farewellSkyAwakening 2.5s ease-out both;
+}
+
+#despedida .farewell-moon-glow {
+  animation: farewellMoonBreathing 10s ease-in-out infinite;
+}
+
+#despedida .farewell-ambient-glow {
+  animation: farewellAmbientBreathing 13s ease-in-out infinite;
+}
+
+/* =========================================
+   15. ANIMACIONES AMBIENTALES
+========================================= */
+
+#despedida .farewell-star {
+  animation: farewellStarTwinkle var(--star-duration, 8s) ease-in-out infinite;
+}
+
+#despedida .farewell-shooting-star {
+  animation: farewellShootingFlight var(--shooting-duration, 12s) linear
+    infinite;
+}
+
+#despedida .farewell-petal {
+  animation: farewellPetalFall var(--petal-duration, 16s) linear infinite;
+}
+
+/* =========================================
+   16. REVELACIÓN GENERAL
+========================================= */
+
+#despedida .farewell-visible {
+  animation: farewellElegantReveal 1.5s ease both;
+}
+
+/* =========================================
+   17. NÚMERO ROMANO XVI
+========================================= */
+
+#despedida .farewell-monogram.farewell-visible {
+  animation: none;
+  opacity: 1;
+}
+
+#despedida .farewell-visible .farewell-monogram-halo {
+  animation: farewellMonogramGlow 8s ease-in-out infinite;
+}
+
+#despedida .farewell-visible .farewell-monogram-star {
+  animation: farewellStarTwinkle 6s ease-in-out infinite;
+}
+
+#despedida .farewell-visible .farewell-roman-number {
+  animation: farewellMonogramReveal 2s ease both;
+}
+
+#despedida .farewell-visible .farewell-monogram-lines > span {
+  animation: farewellLineDraw 1.5s ease 0.6s both;
+}
+
+#despedida .farewell-visible .farewell-monogram-lines i {
+  animation: farewellElegantReveal 1s ease 0.7s both;
+}
+
+/* =========================================
+   18. TÍTULO DE DESPEDIDA
+========================================= */
+
+#despedida .farewell-header.farewell-visible {
+  animation: none;
+  opacity: 1;
+}
+
+#despedida .farewell-visible .farewell-title-first {
+  animation: farewellElegantReveal 1.5s ease both;
+}
+
+#despedida .farewell-visible .farewell-title-script {
+  animation:
+    farewellElegantReveal 1.6s ease 0.35s both,
+    farewellTitleGlow 9s ease-in-out 2s infinite;
+}
+
+#despedida .farewell-visible .farewell-title-ornament > span {
+  animation: farewellLineDraw 1.4s ease 0.65s both;
+}
+
+#despedida .farewell-visible .farewell-title-ornament i {
+  animation: farewellStarTwinkle 7s ease-in-out infinite;
+}
+
+/* =========================================
+   19. DEDICATORIA FINAL
+========================================= */
+
+#despedida .farewell-dedication.farewell-visible {
+  animation: none;
+  opacity: 1;
+}
+
+#despedida .farewell-visible .farewell-first-message {
+  animation: farewellElegantReveal 1.6s ease both;
+}
+
+#despedida .farewell-visible .farewell-small-star {
+  animation: farewellElegantReveal 1.2s ease 0.45s both;
+}
+
+#despedida .farewell-visible .farewell-second-message {
+  animation: farewellElegantReveal 1.7s ease 0.65s both;
+}
+
+/* =========================================
+   20. FIRMA LUMINOSA
+========================================= */
+
+#despedida .farewell-signature-area.farewell-visible {
+  animation: none;
+  opacity: 1;
+}
+
+#despedida .farewell-visible .farewell-affection {
+  animation: farewellElegantReveal 1.3s ease both;
+}
+
+#despedida.farewell-signature-writing .farewell-signature-glow {
+  animation: farewellSignatureHalo 3s ease both;
+}
+
+#despedida.farewell-signature-complete .farewell-signature {
+  animation: farewellSignatureGlow 8s ease-in-out infinite;
+}
+
+#despedida .farewell-signature-spark {
+  animation: farewellSignatureDust var(--signature-spark-duration, 1100ms)
+    ease-out both;
+}
+
+/* =========================================
+   21. APARICIÓN DE LA FECHA Y DESPEDIDA
+========================================= */
+
+#despedida .farewell-footer.farewell-visible {
+  animation: none;
+  opacity: 1;
+}
+
+#despedida .farewell-visible .farewell-date {
+  animation: farewellElegantReveal 1.4s ease both;
+}
+
+#despedida .farewell-visible .farewell-final-message {
+  animation: farewellElegantReveal 1.5s ease 0.45s both;
+}
+
+#despedida .farewell-visible .farewell-final-star {
+  animation:
+    farewellFinalStarIgnition 1.8s ease 0.8s both,
+    farewellStarTwinkle 7s ease-in-out 2.6s infinite;
+}
+
+/* =========================================
+   22. ANIMACIÓN DE LOS GIRASOLES
+========================================= */
+
+#despedida.farewell-landscape-ready .farewell-landscape {
+  animation: farewellLandscapeReveal 2s ease both;
+}
+
+/* Mantener sincronizada la imagen
+   con su máscara de iluminación. */
+
+#despedida .farewell-sunflowers,
+#despedida .farewell-flower-light {
+  transform-origin: center bottom;
+
+  animation: farewellFlowerSway 12s ease-in-out infinite;
+}
+
+#despedida .farewell-flower-light {
+  animation:
+    farewellFlowerSway 12s ease-in-out infinite,
+    farewellFlowerReflection 9s ease-in-out infinite;
+}
+
+/* LUCIÉRNAGAS */
+
+#despedida .farewell-firefly {
+  animation: farewellFireflyFlight var(--firefly-duration, 9s) ease-in-out
+    infinite;
+}
+
+/* =========================================
+   23. OPTIMIZACIÓN FUERA DE PANTALLA
+
+   Pausar efectos ambientales cuando
+   el invitado abandona esta sección.
+========================================= */
+
+#despedida:not(.farewell-in-view)
+  :is(
+    .farewell-star,
+    .farewell-shooting-star,
+    .farewell-petal,
+    .farewell-moon-glow,
+    .farewell-ambient-glow,
+    .farewell-monogram-halo,
+    .farewell-monogram-star,
+    .farewell-title-ornament i,
+    .farewell-sunflowers,
+    .farewell-flower-light,
+    .farewell-firefly
+  ) {
+  animation-play-state: paused;
+}
+
+#despedida.farewell-signature-complete:not(.farewell-in-view)
+  .farewell-signature {
+  animation-play-state: paused;
+}
+
+/* =========================================
+   24. OPTIMIZACIÓN PARA CELULARES
+========================================= */
+
+@media (max-width: 600px) {
+  #despedida .farewell-star {
+    text-shadow:
+      0 0 4px #ffffff88,
+      0 0 8px #e9c77d55;
+  }
+
+  #despedida .farewell-shooting-star::before {
+    box-shadow:
+      0 0 5px 2px #ffffff,
+      0 0 12px 3px #e9c77d88;
+  }
+
+  #despedida .farewell-firefly {
+    box-shadow:
+      0 0 5px 1px #ffffff88,
+      0 0 10px 2px #e9c77d77;
+  }
+}
+
+/* =========================================
+   25. ACCESIBILIDAD
+
+   Movimiento reducido.
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  #despedida *,
+  #despedida *::before,
+  #despedida *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  #despedida .farewell-reveal,
+  #despedida .farewell-landscape {
+    opacity: 1 !important;
+  }
+
+  #despedida .farewell-signature {
+    clip-path: none !important;
+  }
+
+  #despedida #farewellSignaturePath {
+    stroke-dashoffset: 0 !important;
+  }
+
+  #despedida .farewell-shooting-stars,
+  #despedida .farewell-petals,
+  #despedida .farewell-signature-light,
+  #despedida .farewell-signature-particles {
+    display: none !important;
+  }
+}
+
+/* =========================================
+   FIN DE LAS ANIMACIONES DE LA SECCIÓN 11
+========================================= */
+
+/* =========================================
+   OPTIMIZACIÓN DEL PAISAJE FINAL
+========================================= */
+
+#despedida:not(.farewell-landscape-in-view) .farewell-sunflowers,
+#despedida:not(.farewell-landscape-in-view) .farewell-flower-light,
+#despedida:not(.farewell-landscape-in-view) .farewell-firefly {
+  animation-play-state: paused;
+}
+
+/* DETENER RESPLANDORES CONTINUOS
+   CUANDO LA SECCIÓN NO ESTÁ VISIBLE */
+
+#despedida:not(.farewell-in-view) .farewell-title-script {
+  animation-play-state: running, paused;
+}
+
+#despedida:not(.farewell-in-view) .farewell-final-star {
+  animation-play-state: running, paused;
+}
+
+/* =========================================
+   SWEET SIXTEEN ALEXANDRA
+   REPRODUCTOR MUSICAL PREMIUM
+   ANIMACIONES - GOLDEN HOUR
+========================================= */
+
+/* =========================================
+   01. APARICIÓN INICIAL DEL REPRODUCTOR
+========================================= */
+
+@keyframes premiumMusicEntrance {
+  from {
+    opacity: 0;
+    translate: 0 20px;
+    filter: blur(5px);
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+    filter: blur(0);
+  }
+}
+
+#premiumMusicPlayer.music-visible {
+  animation: premiumMusicEntrance 1.4s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+/* =========================================
+   02. EXPANSIÓN DEL PANEL
+========================================= */
+
+@keyframes premiumMusicPanelOpen {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#premiumMusicPlayer.music-expanded .music-expanded-panel {
+  animation: premiumMusicPanelOpen 0.55s ease both;
+}
+
+/* CIERRE DEL PANEL */
+
+@keyframes premiumMusicPanelClose {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+#premiumMusicPlayer.music-collapsing .music-expanded-panel {
+  animation: premiumMusicPanelClose 0.25s ease both;
+}
+
+/* =========================================
+   03. REVELACIÓN DE LOS ELEMENTOS
+========================================= */
+
+@keyframes premiumMusicContentReveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#premiumMusicPlayer.music-expanded .music-panel-header {
+  animation: premiumMusicContentReveal 0.6s ease 0.05s both;
+}
+
+#premiumMusicPlayer.music-expanded .music-track-composition {
+  animation: premiumMusicContentReveal 0.65s ease 0.1s both;
+}
+
+#premiumMusicPlayer.music-expanded .music-expanded-wave {
+  animation: premiumMusicContentReveal 0.6s ease 0.2s both;
+}
+
+#premiumMusicPlayer.music-expanded .music-progress-area {
+  animation: premiumMusicContentReveal 0.6s ease 0.25s both;
+}
+
+#premiumMusicPlayer.music-expanded .music-main-controls {
+  animation: premiumMusicContentReveal 0.65s ease 0.3s both;
+}
+
+#premiumMusicPlayer.music-expanded .music-volume-area {
+  animation: premiumMusicContentReveal 0.6s ease 0.35s both;
+}
+
+#premiumMusicPlayer.music-expanded .music-panel-footer {
+  animation: premiumMusicContentReveal 0.6s ease 0.4s both;
+}
+
+/* =========================================
+   04. ROTACIÓN REALISTA DEL VINILO
+
+   La portada original gira junto
+   con el disco y sus surcos.
+========================================= */
+
+@keyframes premiumVinylRotation {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+#premiumMusicPlayer .music-vinyl {
+  animation: premiumVinylRotation 12s linear infinite;
+
+  animation-play-state: paused;
+}
+
+/* ACTIVAR ROTACIÓN AL REPRODUCIR */
+
+#premiumMusicPlayer.music-playing .music-vinyl {
+  animation-play-state: running;
+}
+
+/* =========================================
+   05. ILUMINACIÓN DETRÁS DEL VINILO
+========================================= */
+
+@keyframes premiumVinylHalo {
+  0%,
+  100% {
+    opacity: 0.4;
+    scale: 0.95;
+  }
+
+  50% {
+    opacity: 0.9;
+    scale: 1.1;
+  }
+}
+
+#premiumMusicPlayer .music-vinyl-halo {
+  animation: premiumVinylHalo 6s ease-in-out infinite;
+
+  animation-play-state: paused;
+}
+
+#premiumMusicPlayer.music-playing .music-vinyl-halo {
+  animation-play-state: running;
+}
+
+/* =========================================
+   06. REFLEJO SOBRE EL VINILO
+========================================= */
+
+@keyframes premiumVinylReflection {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+
+  50% {
+    opacity: 0.85;
+  }
+}
+
+#premiumMusicPlayer .music-vinyl-reflection {
+  animation: premiumVinylReflection 7s ease-in-out infinite;
+
+  animation-play-state: paused;
+}
+
+#premiumMusicPlayer.music-playing .music-vinyl-reflection {
+  animation-play-state: running;
+}
+
+/* =========================================
+   07. ONDAS MUSICALES
+
+   Cada barra tendrá una altura,
+   velocidad y retraso independiente.
+========================================= */
+
+@keyframes premiumMusicWaveDance {
+  0%,
+  100% {
+    transform: scaleY(0.25);
+  }
+
+  25% {
+    transform: scaleY(0.85);
+  }
+
+  50% {
+    transform: scaleY(0.45);
+  }
+
+  75% {
+    transform: scaleY(1);
+  }
+}
+
+#premiumMusicPlayer .music-wave-bar {
+  animation: premiumMusicWaveDance var(--wave-duration, 0.9s) ease-in-out
+    var(--wave-delay, 0s) infinite;
+
+  animation-play-state: paused;
+
+  transition: opacity 0.35s ease;
+}
+
+#premiumMusicPlayer.music-playing .music-wave-bar {
+  animation-play-state: running;
+}
+
+/* ONDAS DETENIDAS AL PAUSAR */
+
+#premiumMusicPlayer:not(.music-playing) .music-wave-bar {
+  opacity: 0.4;
+}
+
+/* =========================================
+   08. HALO EXTERIOR DEL REPRODUCTOR
+========================================= */
+
+@keyframes premiumMusicAura {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+
+  50% {
+    opacity: 0.85;
+  }
+}
+
+#premiumMusicPlayer .music-player-aura {
+  animation: premiumMusicAura 8s ease-in-out infinite;
+
+  animation-play-state: paused;
+}
+
+#premiumMusicPlayer.music-playing .music-player-aura {
+  animation-play-state: running;
+}
+
+/* =========================================
+   09. REFLEJO DEL BOTÓN PRINCIPAL
+========================================= */
+
+@keyframes premiumMusicButtonShine {
+  0%,
+  60% {
+    transform: translateX(-150%);
+  }
+
+  85%,
+  100% {
+    transform: translateX(150%);
+  }
+}
+
+#premiumMusicPlayer.music-playing .music-play-shine {
+  animation: premiumMusicButtonShine 7s ease-in-out infinite;
+}
+
+/* =========================================
+   10. RESPLANDOR DEL BOTÓN AL PRESIONAR
+========================================= */
+
+@keyframes premiumMusicButtonFlash {
+  0% {
+    box-shadow: 0 0 0 transparent;
+  }
+
+  35% {
+    box-shadow:
+      0 0 12px #ffffff88,
+      0 0 22px #e9c77d99,
+      0 0 32px #e9c77d44;
+  }
+
+  100% {
+    box-shadow: 0 0 0 transparent;
+  }
+}
+
+#premiumMusicPlayer .music-is-pressed {
+  animation: premiumMusicButtonFlash 0.65s ease both;
+}
+
+/* =========================================
+   11. DESTELLOS BLANCOS Y DORADOS
+========================================= */
+
+@keyframes premiumMusicSparkBurst {
+  0% {
+    opacity: 0;
+
+    transform: translate(-50%, -50%) scale(0.3);
+  }
+
+  18% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+
+    transform: translate(
+        var(--music-spark-x, 30px),
+        var(--music-spark-y, -30px)
+      )
+      rotate(var(--music-spark-rotation, 90deg)) scale(0.15);
+  }
+}
+
+#premiumMusicPlayer .music-player-spark {
+  animation: premiumMusicSparkBurst var(--music-spark-duration, 900ms) ease-out
+    both;
+}
+
+/* =========================================
+   12. ESTRELLA DEL ENCABEZADO
+========================================= */
+
+@keyframes premiumMusicStarTwinkle {
+  0%,
+  100% {
+    opacity: 0.55;
+
+    text-shadow: 0 0 5px #e9c77d44;
+  }
+
+  50% {
+    opacity: 1;
+
+    text-shadow:
+      0 0 8px #ffffff,
+      0 0 15px #e9c77d88;
+  }
+}
+
+#premiumMusicPlayer .music-panel-heading > span,
+#premiumMusicPlayer .music-time-star {
+  animation: premiumMusicStarTwinkle 6s ease-in-out infinite;
+}
+
+/* =========================================
+   13. OPTIMIZACIÓN DEL REPRODUCTOR
+
+   Pausar el disco y las ondas grandes
+   cuando el panel está minimizado.
+========================================= */
+
+#premiumMusicPlayer:not(.music-expanded)
+  :is(
+    .music-vinyl,
+    .music-vinyl-halo,
+    .music-vinyl-reflection,
+    .music-expanded-wave .music-wave-bar
+  ) {
+  animation-play-state: paused;
+}
+
+/* PAUSAR EFECTOS CUANDO LA PESTAÑA
+   DEL NAVEGADOR NO ESTÁ VISIBLE */
+
+#premiumMusicPlayer.music-tab-hidden
+  :is(
+    .music-vinyl,
+    .music-vinyl-halo,
+    .music-vinyl-reflection,
+    .music-wave-bar,
+    .music-player-aura,
+    .music-play-shine,
+    .music-panel-heading > span,
+    .music-time-star
+  ) {
+  animation-play-state: paused;
+}
+
+/* =========================================
+   14. ACCESIBILIDAD
+
+   Respetar la preferencia del usuario
+   de reducir las animaciones.
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  #premiumMusicPlayer,
+  #premiumMusicPlayer *,
+  #premiumMusicPlayer *::before,
+  #premiumMusicPlayer *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  #premiumMusicPlayer .music-player-particles {
+    display: none !important;
+  }
+}
+
+/* =========================================
+   FIN DE LAS ANIMACIONES
+   REPRODUCTOR MUSICAL PREMIUM
+========================================= */
+
+/* PAUSAR EFECTOS DURANTE LA CARGA DEL AUDIO */
+
+#premiumMusicPlayer.music-buffering
+  :is(
+    .music-vinyl,
+    .music-vinyl-halo,
+    .music-vinyl-reflection,
+    .music-wave-bar,
+    .music-player-aura,
+    .music-play-shine
+  ) {
+  animation-play-state: paused;
+}
+
+/* =========================================
+   SECCIÓN 01
+   OPTIMIZACIÓN DE LA CARGA INICIAL
+========================================= */
+
+@keyframes welcomeSmoothEntrance {
+  from {
+    opacity: 0.85;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TÍTULO SUPERIOR */
+
+#bienvenida .welcome-top {
+  animation: welcomeSmoothEntrance 0.7s ease both;
+}
+
+/* ORNAMENTO SUPERIOR */
+
+#bienvenida .top-ornament {
+  animation: welcomeSmoothEntrance 0.6s ease both;
+}
+
+/* FECHA DEL EVENTO */
+
+#bienvenida .welcome-copy .date {
+  animation: welcomeSmoothEntrance 0.7s ease both;
+}
+
+/* SEPARADOR DORADO */
+
+#bienvenida .welcome-copy .ornament {
+  animation: welcomeSmoothEntrance 0.7s ease both;
+}
+
+/* BOTÓN ABRIR INVITACIÓN */
+
+#bienvenida .button-wrapper {
+  animation: welcomeSmoothEntrance 0.8s ease both;
+}
+
+/* DEDICATORIA INFERIOR */
+
+#bienvenida .welcome-bottom {
+  animation: welcomeSmoothEntrance 0.8s ease both;
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+  #bienvenida .welcome-top,
+  #bienvenida .top-ornament,
+  #bienvenida .welcome-copy .date,
+  #bienvenida .welcome-copy .ornament,
+  #bienvenida .button-wrapper,
+  #bienvenida .welcome-bottom {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* =========================================
+   BOTÓN CELESTIAL PREMIUM
+   ANIMACIONES DE APERTURA
+========================================= */
+
+/* =========================================
+   01. REFLEJO METÁLICO EN REPOSO
+========================================= */
+
+@keyframes celestialButtonShine {
+  0%,
+  65% {
+    transform: translateX(-160%);
+  }
+
+  90%,
+  100% {
+    transform: translateX(160%);
+  }
+}
+
+#bienvenida .open-button-shine {
+  animation: celestialButtonShine 7s ease-in-out infinite;
+}
+
+/* =========================================
+   02. ESTRELLA DECORATIVA
+========================================= */
+
+@keyframes celestialButtonStar {
+  0%,
+  100% {
+    opacity: 0.65;
+
+    transform: scale(0.9);
+
+    text-shadow: 0 0 4px #e9c77d44;
+  }
+
+  50% {
+    opacity: 1;
+
+    transform: scale(1.12);
+
+    text-shadow:
+      0 0 5px #ffffff,
+      0 0 12px #e9c77d88;
+  }
+}
+
+#bienvenida .open-button-star {
+  animation: celestialButtonStar 4s ease-in-out infinite;
+}
+
+/* =========================================
+   03. ENCENDIDO DEL BOTÓN AL PRESIONAR
+========================================= */
+
+@keyframes celestialButtonIgnition {
+  0% {
+    transform: scale(1);
+  }
+
+  25% {
+    transform: scale(0.97);
+
+    box-shadow:
+      0 0 15px #ffffff66,
+      0 0 30px #e9c77d66;
+  }
+
+  65% {
+    transform: scale(1.035);
+
+    box-shadow:
+      0 0 20px #fff0bd88,
+      0 0 40px #e9c77d77;
+  }
+
+  100% {
+    transform: scale(1);
+
+    box-shadow:
+      0 0 10px #e9c77d66,
+      0 0 25px #ffffff33;
+  }
+}
+
+#bienvenida .celestial-open-button.is-opening {
+  animation: celestialButtonIgnition 0.65s ease both;
+}
+
+/* =========================================
+   04. HALO LUMINOSO AL PRESIONAR
+========================================= */
+
+@keyframes celestialButtonAuraBurst {
+  0% {
+    opacity: 0.3;
+
+    transform: scale(0.8);
+  }
+
+  40% {
+    opacity: 0.9;
+
+    transform: scale(1.4);
+  }
+
+  100% {
+    opacity: 0;
+
+    transform: scale(2);
+  }
+}
+
+#bienvenida .is-opening .open-button-aura {
+  animation: celestialButtonAuraBurst 0.85s ease-out both;
+}
+
+/* =========================================
+   05. DESTELLOS BLANCOS Y DORADOS
+========================================= */
+
+@keyframes celestialButtonParticle {
+  0% {
+    opacity: 0;
+
+    transform: translate(-50%, -50%) scale(0.25);
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  65% {
+    opacity: 0.85;
+  }
+
+  100% {
+    opacity: 0;
+
+    transform: translate(var(--spark-x), var(--spark-y))
+      rotate(var(--spark-rotation)) scale(0.15);
+  }
+}
+
+#bienvenida .open-button-particle {
+  animation: celestialButtonParticle var(--spark-duration, 900ms)
+    cubic-bezier(0.15, 0.6, 0.35, 1) var(--spark-delay, 0ms) both;
+}
+
+/* =========================================
+   TRANSICIÓN CINEMATOGRÁFICA
+   EL DESPERTAR DE LAS ESTRELLAS
+========================================= */
+
+/* =========================================
+   06. APARICIÓN DEL FONDO CELESTIAL
+========================================= */
+
+@keyframes celestialTransitionReveal {
+  0% {
+    opacity: 0;
+  }
+
+  30%,
+  55% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+#cinematicTransition.active {
+  animation: celestialTransitionReveal 2.2s ease-in-out both;
+}
+
+/* =========================================
+   07. EXPANSIÓN DE LA LUZ
+========================================= */
+
+@keyframes celestialTransitionLight {
+  0% {
+    opacity: 0;
+
+    transform: scale(0.025);
+  }
+
+  25% {
+    opacity: 0.85;
+
+    transform: scale(0.35);
+  }
+
+  55% {
+    opacity: 0.45;
+
+    transform: scale(0.8);
+  }
+
+  100% {
+    opacity: 0;
+
+    transform: scale(1.35);
+  }
+}
+
+#cinematicTransition.active .transition-light {
+  animation: celestialTransitionLight 2.1s ease-out both;
+}
+
+/* =========================================
+   08. ONDAS DE LUZ DORADA
+========================================= */
+
+@keyframes celestialTransitionRing {
+  0% {
+    opacity: 0;
+
+    transform: scale(0.03);
+  }
+
+  18% {
+    opacity: 0.75;
+  }
+
+  55% {
+    opacity: 0.4;
+  }
+
+  100% {
+    opacity: 0;
+
+    transform: scale(3);
+  }
+}
+
+#cinematicTransition.active .ring-one {
+  animation: celestialTransitionRing 1.8s ease-out both;
+}
+
+#cinematicTransition.active .ring-two {
+  animation: celestialTransitionRing 1.8s ease-out 0.15s both;
+}
+
+#cinematicTransition.active .ring-three {
+  animation: celestialTransitionRing 1.8s ease-out 0.3s both;
+}
+
+/* =========================================
+   09. REVELACIÓN DEL EMBLEMA XVI
+========================================= */
+
+@keyframes celestialEmblemReveal {
+  0%,
+  10% {
+    opacity: 0;
+
+    transform: scale(0.85);
+  }
+
+  32%,
+  58% {
+    opacity: 1;
+
+    transform: scale(1);
+  }
+
+  100% {
+    opacity: 0;
+
+    transform: scale(1.07);
+  }
+}
+
+#cinematicTransition.active .transition-emblem {
+  animation: celestialEmblemReveal 2.2s ease both;
+}
+
+/* =========================================
+   10. ESTRELLAS QUE RECORREN LA PANTALLA
+========================================= */
+
+@keyframes celestialTransitionParticle {
+  0% {
+    opacity: 0;
+
+    transform: scale(0.1);
+  }
+
+  18% {
+    opacity: 1;
+  }
+
+  60% {
+    opacity: 0.85;
+  }
+
+  100% {
+    opacity: 0;
+
+    transform: translate(var(--particle-x), var(--particle-y)) rotate(100deg)
+      scale(0.3);
+  }
+}
+
+#cinematicTransition.active .transition-particle {
+  animation: celestialTransitionParticle var(--particle-duration, 1.8s)
+    cubic-bezier(0.15, 0.65, 0.35, 1) var(--particle-delay, 0s) both;
+}
+
+/* =========================================
+   11. BARRIDO LUMINOSO FINAL
+========================================= */
+
+@keyframes celestialFinalSweep {
+  0% {
+    opacity: 0;
+
+    transform: translateX(-150%);
+  }
+
+  30% {
+    opacity: 0.65;
+  }
+
+  75% {
+    opacity: 0.35;
+  }
+
+  100% {
+    opacity: 0;
+
+    transform: translateX(150%);
+  }
+}
+
+#cinematicTransition.active::after {
+  animation: celestialFinalSweep 1.1s ease-in-out 0.85s both;
+}
+
+/* =========================================
+   12. ENTRADA SUAVE DE LA PORTADA
+========================================= */
+
+@keyframes celestialCoverEntrance {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+#invitation.cinematic-enter {
+  animation: celestialCoverEntrance 0.95s ease both;
+}
+
+/* =========================================
+   13. ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  #bienvenida .celestial-open-button,
+  #bienvenida .celestial-open-button *,
+  #cinematicTransition,
+  #cinematicTransition *,
+  #cinematicTransition::after,
+  #invitation.cinematic-enter {
+    animation: none !important;
+
+    transition: none !important;
+  }
+}
+
+/* FIN DE LAS ANIMACIONES CELESTIALES */
+
+/* =========================================
+   SECCIONES 01 Y 02
+   TRANSICIÓN CELESTIAL MÁS RÁPIDA
+========================================= */
+
+/* ENCENDIDO DEL BOTÓN */
+
+#bienvenida .celestial-open-button.is-opening {
+  animation-duration: 0.35s;
+}
+
+#bienvenida .is-opening .open-button-aura {
+  animation-duration: 0.45s;
+}
+
+/* DESTELLOS DEL BOTÓN */
+
+#bienvenida .open-button-particle {
+  animation-duration: 0.5s;
+}
+
+/* TRANSICIÓN PRINCIPAL */
+
+#cinematicTransition.active {
+  animation-duration: 1.15s;
+}
+
+/* EXPANSIÓN DE LA LUZ */
+
+#cinematicTransition.active .transition-light {
+  animation-duration: 1.05s;
+}
+
+/* ANILLOS DORADOS */
+
+#cinematicTransition.active .ring-one {
+  animation-duration: 0.9s;
+  animation-delay: 0s;
+}
+
+#cinematicTransition.active .ring-two {
+  animation-duration: 0.9s;
+  animation-delay: 0.08s;
+}
+
+#cinematicTransition.active .ring-three {
+  animation-duration: 0.9s;
+  animation-delay: 0.16s;
+}
+
+/* EMBLEMA XVI */
+
+#cinematicTransition.active .transition-emblem {
+  animation-duration: 1.15s;
+}
+
+/* PARTÍCULAS CELESTIALES */
+
+#cinematicTransition.active .transition-particle {
+  animation-duration: 0.9s;
+  animation-delay: 0.05s;
+}
+
+/* BARRIDO LUMINOSO FINAL */
+
+#cinematicTransition.active::after {
+  animation-duration: 0.65s;
+  animation-delay: 0.35s;
+}
+
+/* ENTRADA DE LA SECCIÓN 02 */
+
+#invitation.cinematic-enter {
+  animation-duration: 0.6s;
+}
+
+/* FIN DE LA OPTIMIZACIÓN */
+/* OPTIMIZACIÓN GLOBAL: las secciones alejadas no animan. */
+section.performance-offscreen,
+section.performance-offscreen *,
+section.performance-offscreen::before,
+section.performance-offscreen::after,
+section.performance-offscreen *::before,
+section.performance-offscreen *::after {
+  animation-play-state: paused !important;
+}
+
+/* Luz que recorre el perímetro real del botón, sin animar su fondo. */
+@keyframes alexandraPillOrbit {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+@keyframes alexandraPillTip {
+  from {
+    stroke-dashoffset: -11;
+  }
+  to {
+    stroke-dashoffset: -111;
+  }
+}
+.alexandra-pill .pill-edge-trail {
+  animation: alexandraPillOrbit 4.5s linear infinite;
+}
+.alexandra-pill .pill-edge-tip {
+  animation: alexandraPillTip 4.5s linear infinite;
+}
+.alexandra-pill:disabled .pill-edge,
+.alexandra-pill[aria-disabled="true"] .pill-edge {
+  visibility: hidden;
+}
+.alexandra-pill:active .pill-edge rect {
+  stroke-width: 3px;
+}
+section.performance-offscreen .alexandra-pill .pill-edge rect {
+  animation-play-state: paused !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .alexandra-pill .pill-edge rect {
+    animation: none !important;
+  }
+  .alexandra-pill .pill-edge {
+    display: none;
+  }
+}
+
+
+/* =========================================
+   SECCIÓN 04
+   ANIMACIONES DE TARJETAS DE CRISTAL
+========================================= */
+
+
+/* =========================================
+   01. APARICIÓN DE LA TARJETA
+========================================= */
+
+@keyframes familyGlassCardReveal {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(16px) scale(.98);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* =========================================
+   02. ENCENDIDO DEL MARCO DORADO
+========================================= */
+
+@keyframes familyGlassFrameLight {
+
+    0% {
+
+        opacity: .35;
+    }
+
+    45% {
+
+        opacity: 1;
+    }
+
+    100% {
+
+        opacity: .75;
+    }
+}
+
+
+/* =========================================
+   03. DESTELLO DEL MEDALLÓN
+========================================= */
+
+@keyframes familyMedallionReveal {
+
+    0% {
+
+        opacity: 0;
+
+        scale: .75;
+    }
+
+    65% {
+
+        opacity: 1;
+
+        scale: 1.06;
+    }
+
+    100% {
+
+        opacity: 1;
+
+        scale: 1;
+    }
+}
+
+
+/* =========================================
+   04. ACTIVAR TARJETAS AL HACER SCROLL
+========================================= */
+
+#familia .family-glass-card.family-group-visible {
+
+    animation:
+
+        familyGlassCardReveal
+
+        .7s ease-out both;
+}
+
+
+/* MEDALLÓN */
+
+#familia .family-group-visible
+.family-card-medallion {
+
+    animation:
+
+        familyMedallionReveal
+
+        .75s ease-out .15s both;
+}
+
+
+/* MARCO DORADO */
+
+#familia .family-group-visible
+.family-card-frame {
+
+    animation:
+
+        familyGlassFrameLight
+
+        1.2s ease-out .15s both;
+}
+
+
+/* =========================================
+   05. ENTRADA DE LOS TEXTOS
+========================================= */
+
+#familia .family-group-visible
+.family-chapter {
+
+    animation: familyGlassCardReveal
+
+        .5s ease .1s both;
+}
+
+#familia .family-group-visible
+.family-role {
+
+    animation: familyGlassCardReveal
+
+        .65s ease .2s both;
+}
+
+#familia .family-group-visible
+.family-name:first-child {
+
+    animation: familyGlassCardReveal
+
+        .65s ease .3s both;
+}
+
+#familia .family-group-visible
+.family-couple-decoration {
+
+    animation: familyGlassCardReveal
+
+        .6s ease .35s both;
+}
+
+#familia .family-group-visible
+.family-name:last-child {
+
+    animation: familyGlassCardReveal
+
+        .65s ease .4s both;
+}
+
+#familia .family-group-visible
+.family-group-message {
+
+    animation: familyGlassCardReveal
+
+        .65s ease .5s both;
+}
+
+
+/* =========================================
+   06. TARJETA DE AGRADECIMIENTO
+========================================= */
+
+#familia .family-thanks-card.family-footer-visible {
+
+    animation: familyGlassCardReveal
+
+        .8s ease both;
+}
+
+#familia .family-footer-visible
+.family-thanks {
+
+    animation: familyGlassCardReveal
+
+        .65s ease .15s both;
+}
+
+#familia .family-footer-visible
+.family-gratitude {
+
+    animation: familyGlassCardReveal
+
+        .7s ease .3s both;
+}
+
+
+/* =========================================
+   07. OPTIMIZACIÓN FUERA DE PANTALLA
+========================================= */
+
+#familia:not(.family-in-view)
+.family-glass-card,
+
+#familia:not(.family-in-view)
+.family-glass-card *,
+
+#familia:not(.family-in-view)
+.family-thanks-card,
+
+#familia:not(.family-in-view)
+.family-thanks-card * {
+
+    animation-play-state: paused;
+}
+
+
+/* =========================================
+   08. ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #familia .family-glass-card,
+
+    #familia .family-thanks-card,
+
+    #familia .family-card-medallion,
+
+    #familia .family-card-frame {
+
+        animation: none !important;
+
+        opacity: 1 !important;
+    }
+}
+
+/* FIN DE LAS ANIMACIONES */
+
+/* =========================================
+   ANIMACIONES · SECCIÓN 06
+========================================= */
+
+@keyframes vitralFloat {
+    0%,
+    100% {
+        transform: translateY(0px) scale(1);
+    }
+    50% {
+        transform: translateY(-8px) scale(1.012);
+    }
+}
+
+@keyframes crossPulse {
+    0%,
+    100% {
+        opacity: .7;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.08);
+    }
+}
